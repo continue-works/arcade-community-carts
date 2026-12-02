@@ -1,0 +1,47 @@
+{
+  "schema": "continue.game-data.v1",
+  "games": [
+    {
+      "sha256": "dc3c4e68d51b703b87d3e1ec7369450f2c52f0f5c345dbc87a17f68c8dbd75ec",
+      "platform": "nes",
+      "title": "Super Tilt Bro.",
+      "rom": "super-tilt-bro-1.1.nes",
+      "fields": {
+        "summary": "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。",
+        "developer": "Sylvain Gadrat and contributors",
+        "genre": "Fighting",
+        "players": "1–2"
+      },
+      "media": [
+        {
+          "path": "media/box-art.png",
+          "sha256": "b1028ad300e6d71997de705b12358be43f244673dd13eceb14783e056ca66835",
+          "purpose": "cover",
+          "source_url": "https://sgadrat.itch.io/super-tilt-bro",
+          "caption": "Super Tilt Bro."
+        },
+        {
+          "path": "media/screenshot-1.png",
+          "sha256": "fafacfb12a3fc41a53e5dd5172313804783d52162df9bd23296e2718ca7dea9a",
+          "purpose": "screenshot",
+          "source_url": "https://sgadrat.itch.io/super-tilt-bro",
+          "caption": "Super Tilt Bro."
+        },
+        {
+          "path": "media/screenshot-2.png",
+          "sha256": "4faeb9d32ac05219d9c3adf68c388023ad7ceed3ba22b316918103d700ae6969",
+          "purpose": "screenshot",
+          "source_url": "https://sgadrat.itch.io/super-tilt-bro",
+          "caption": "Super Tilt Bro."
+        },
+        {
+          "path": "media/screenshot-3.png",
+          "sha256": "6d818200e47def7d2cd73263f63ed5793b7eeb2a6ad453adb651798b37967802",
+          "purpose": "screenshot",
+          "source_url": "https://sgadrat.itch.io/super-tilt-bro",
+          "caption": "Super Tilt Bro."
+        }
+      ]
+    }
+  ]
+}

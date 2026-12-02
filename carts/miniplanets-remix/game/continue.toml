@@ -1,0 +1,12 @@
+schema = "continue.resource.v1"
+type = "content"
+id = "org.continue.resource.game.miniplanets-remix"
+name = "Miniplanets REMIX"
+version = "1.0.4"
+author = "Javier Degirolmo (Sik)"
+license = "Zlib"
+description = "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。"
+entrypoint = "miniplanets-remix-rev04.bin"
+[content]
+platform = "md"
+metadata_pack = "metadata.json"

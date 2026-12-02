@@ -1,0 +1,320 @@
+{
+  "schema": "continue.cart-registry.v2",
+  "id": "org.continue.community",
+  "name": "Continue 社区精选",
+  "description": "Continue 整理的社区自制游戏。原作者与许可随包保留；内置来源不代表作者合作或签名验证。",
+  "carts": [
+    {
+      "cart_id": "org.continue.community.games.tobu-tobu-girl-deluxe",
+      "name": {
+        "zh-CN": "Tobu Tobu Girl Deluxe",
+        "en": "Tobu Tobu Girl Deluxe"
+      },
+      "summary": {
+        "zh-CN": "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。",
+        "en": "Bounce upwards, rescue your floating cat, and beat the clock in a colourful handheld platformer."
+      },
+      "default_locale": "zh-CN",
+      "tags": [
+        "homebrew",
+        "game",
+        "gbc",
+        "single-player"
+      ],
+      "publisher": "Continue",
+      "resource_types": [
+        "content"
+      ],
+      "updated_at": "2026-12-03T00:00:00Z",
+      "media": {
+        "icon": [
+          {
+            "url": "media/fe9b4de56c05bf2ae7c2eb298324e7117a765346c78fe63c9f33e8f5ebdccf9d.png",
+            "sha256": "sha256:fe9b4de56c05bf2ae7c2eb298324e7117a765346c78fe63c9f33e8f5ebdccf9d",
+            "byte_size": 5232,
+            "width": 512,
+            "height": 512
+          }
+        ],
+        "cover": [
+          {
+            "url": "media/6e120bb7f19d928669bb1737218e503d60cace75a2a94dd8305dd72c29d67e59.png",
+            "sha256": "sha256:6e120bb7f19d928669bb1737218e503d60cace75a2a94dd8305dd72c29d67e59",
+            "byte_size": 12436,
+            "width": 1200,
+            "height": 600
+          }
+        ],
+        "screenshots": [
+          {
+            "url": "media/b8a43d212d4e70c55f40907a6674d2ef6266d5b939d04c905dd68348f4eec856.png",
+            "sha256": "sha256:b8a43d212d4e70c55f40907a6674d2ef6266d5b939d04c905dd68348f4eec856",
+            "byte_size": 5598,
+            "width": 160,
+            "height": 144
+          },
+          {
+            "url": "media/19a6cd041668980b946c99c4e66e843ad9ea6c0459ec7af3de290a2b9a80825b.png",
+            "sha256": "sha256:19a6cd041668980b946c99c4e66e843ad9ea6c0459ec7af3de290a2b9a80825b",
+            "byte_size": 6936,
+            "width": 160,
+            "height": 144
+          },
+          {
+            "url": "media/7a76d2d12f22c85f8ccf67226ad89f6415fb20ab0d9c02ddd698f27ec106ee44.png",
+            "sha256": "sha256:7a76d2d12f22c85f8ccf67226ad89f6415fb20ab0d9c02ddd698f27ec106ee44",
+            "byte_size": 4953,
+            "width": 160,
+            "height": 144
+          }
+        ]
+      },
+      "latest_version": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "detail": {
+        "url": "carts/org.continue.community.games.tobu-tobu-girl-deluxe.58c41d96218c5be0a2c1b3646d1892d467edd56c62b36eeb500a1bdbb3d999e2.json",
+        "sha256": "sha256:58c41d96218c5be0a2c1b3646d1892d467edd56c62b36eeb500a1bdbb3d999e2",
+        "byte_size": 4626
+      }
+    },
+    {
+      "cart_id": "org.continue.community.games.super-tilt-bro",
+      "name": {
+        "zh-CN": "Super Tilt Bro.",
+        "en": "Super Tilt Bro."
+      },
+      "summary": {
+        "zh-CN": "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。",
+        "en": "Jump into a compact arena and challenge a friend in a local two-player platform fighter."
+      },
+      "default_locale": "zh-CN",
+      "tags": [
+        "homebrew",
+        "game",
+        "nes",
+        "multiplayer"
+      ],
+      "publisher": "Continue",
+      "resource_types": [
+        "content"
+      ],
+      "updated_at": "2026-12-03T00:00:00Z",
+      "media": {
+        "icon": [
+          {
+            "url": "media/24d41d22718c2569caeb1314f82ce376254b3a3e9e3fc90e0427469879650197.png",
+            "sha256": "sha256:24d41d22718c2569caeb1314f82ce376254b3a3e9e3fc90e0427469879650197",
+            "byte_size": 5435,
+            "width": 512,
+            "height": 512
+          }
+        ],
+        "cover": [
+          {
+            "url": "media/1f761ea94c8711ea9fb91d0219566d1a69e9ecb80eea0a243eeb371b2b7ef897.png",
+            "sha256": "sha256:1f761ea94c8711ea9fb91d0219566d1a69e9ecb80eea0a243eeb371b2b7ef897",
+            "byte_size": 12540,
+            "width": 1200,
+            "height": 600
+          }
+        ],
+        "screenshots": [
+          {
+            "url": "media/fafacfb12a3fc41a53e5dd5172313804783d52162df9bd23296e2718ca7dea9a.png",
+            "sha256": "sha256:fafacfb12a3fc41a53e5dd5172313804783d52162df9bd23296e2718ca7dea9a",
+            "byte_size": 6484,
+            "width": 256,
+            "height": 224
+          },
+          {
+            "url": "media/4faeb9d32ac05219d9c3adf68c388023ad7ceed3ba22b316918103d700ae6969.png",
+            "sha256": "sha256:4faeb9d32ac05219d9c3adf68c388023ad7ceed3ba22b316918103d700ae6969",
+            "byte_size": 14178,
+            "width": 256,
+            "height": 224
+          },
+          {
+            "url": "media/6d818200e47def7d2cd73263f63ed5793b7eeb2a6ad453adb651798b37967802.png",
+            "sha256": "sha256:6d818200e47def7d2cd73263f63ed5793b7eeb2a6ad453adb651798b37967802",
+            "byte_size": 13919,
+            "width": 256,
+            "height": 224
+          }
+        ]
+      },
+      "latest_version": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "detail": {
+        "url": "carts/org.continue.community.games.super-tilt-bro.bf8390f59137aa3bfd16cb9eebbbe6194c7500b0dbbb931100ee5308ea1457d1.json",
+        "sha256": "sha256:bf8390f59137aa3bfd16cb9eebbbe6194c7500b0dbbb931100ee5308ea1457d1",
+        "byte_size": 4590
+      }
+    },
+    {
+      "cart_id": "org.continue.community.games.miniplanets-remix",
+      "name": {
+        "zh-CN": "Miniplanets REMIX",
+        "en": "Miniplanets REMIX"
+      },
+      "summary": {
+        "zh-CN": "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。",
+        "en": "Explore tiny wrapping planets, collect keys and crystals, and rescue Qisha's children."
+      },
+      "default_locale": "zh-CN",
+      "tags": [
+        "homebrew",
+        "game",
+        "md",
+        "single-player"
+      ],
+      "publisher": "Continue",
+      "resource_types": [
+        "content"
+      ],
+      "updated_at": "2026-12-03T00:00:00Z",
+      "media": {
+        "icon": [
+          {
+            "url": "media/54913d4c3f577c8d9c72faaa5a48a1989354d9ed14b1c16a830b2f9814fb67cd.png",
+            "sha256": "sha256:54913d4c3f577c8d9c72faaa5a48a1989354d9ed14b1c16a830b2f9814fb67cd",
+            "byte_size": 8432,
+            "width": 512,
+            "height": 512
+          }
+        ],
+        "cover": [
+          {
+            "url": "media/22b9901cc4c9754b95ff76f15176086100005f7fa7ab0b98589a8cc5b6638e1f.png",
+            "sha256": "sha256:22b9901cc4c9754b95ff76f15176086100005f7fa7ab0b98589a8cc5b6638e1f",
+            "byte_size": 17182,
+            "width": 1200,
+            "height": 600
+          }
+        ],
+        "screenshots": [
+          {
+            "url": "media/6ff4adc39208ae609086f18de04caf781cdfb81d992a6a8579168caa36847d85.png",
+            "sha256": "sha256:6ff4adc39208ae609086f18de04caf781cdfb81d992a6a8579168caa36847d85",
+            "byte_size": 21977,
+            "width": 320,
+            "height": 224
+          },
+          {
+            "url": "media/c0a8586173213e025152950c090292f0c84874e018ee9ffb705783c3c553a516.png",
+            "sha256": "sha256:c0a8586173213e025152950c090292f0c84874e018ee9ffb705783c3c553a516",
+            "byte_size": 23468,
+            "width": 320,
+            "height": 224
+          },
+          {
+            "url": "media/6d6de7b8c86520adc7545ad7a87f2849594588ad5e6f389ca7bfd9f487b4c2fd.png",
+            "sha256": "sha256:6d6de7b8c86520adc7545ad7a87f2849594588ad5e6f389ca7bfd9f487b4c2fd",
+            "byte_size": 22296,
+            "width": 320,
+            "height": 224
+          }
+        ]
+      },
+      "latest_version": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "detail": {
+        "url": "carts/org.continue.community.games.miniplanets-remix.13f07e8336fcc84ca78119be1930c423e981eda9140a97336f3148fbf8c48666.json",
+        "sha256": "sha256:13f07e8336fcc84ca78119be1930c423e981eda9140a97336f3148fbf8c48666",
+        "byte_size": 4603
+      }
+    },
+    {
+      "cart_id": "org.continue.community.games.2048-advance",
+      "name": {
+        "zh-CN": "2048 Advance",
+        "en": "2048 Advance"
+      },
+      "summary": {
+        "zh-CN": "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。",
+        "en": "Merge matching tiles with the directional pad, reach 2048, and save your board for later."
+      },
+      "default_locale": "zh-CN",
+      "tags": [
+        "homebrew",
+        "game",
+        "gba",
+        "single-player"
+      ],
+      "publisher": "Continue",
+      "resource_types": [
+        "content"
+      ],
+      "updated_at": "2026-12-03T00:00:00Z",
+      "media": {
+        "icon": [
+          {
+            "url": "media/816d65666672d09b3e051f027d4e7fcb561225efbaba4f4e861f5f33cedc738a.png",
+            "sha256": "sha256:816d65666672d09b3e051f027d4e7fcb561225efbaba4f4e861f5f33cedc738a",
+            "byte_size": 4124,
+            "width": 512,
+            "height": 512
+          }
+        ],
+        "cover": [
+          {
+            "url": "media/0a58e31a6c1ed45722ca0b866c22355c59a71a8e11de3514a42bed505fc25b86.png",
+            "sha256": "sha256:0a58e31a6c1ed45722ca0b866c22355c59a71a8e11de3514a42bed505fc25b86",
+            "byte_size": 13470,
+            "width": 1200,
+            "height": 600
+          }
+        ],
+        "screenshots": [
+          {
+            "url": "media/ac9c4622cebe73ac399ab8d77aeb6af00ce57d5ed7ebd34b82603533710571f5.png",
+            "sha256": "sha256:ac9c4622cebe73ac399ab8d77aeb6af00ce57d5ed7ebd34b82603533710571f5",
+            "byte_size": 5372,
+            "width": 240,
+            "height": 160
+          },
+          {
+            "url": "media/7e4851b1a39e17b65d39ede2c451e3dde4c42c5dce4bc6045d296bd4612c79d2.png",
+            "sha256": "sha256:7e4851b1a39e17b65d39ede2c451e3dde4c42c5dce4bc6045d296bd4612c79d2",
+            "byte_size": 5924,
+            "width": 240,
+            "height": 160
+          },
+          {
+            "url": "media/792ee53c641a6fdef4753f63b1e2f001bf8e07be7a4a3e00e5cacef324bba440.png",
+            "sha256": "sha256:792ee53c641a6fdef4753f63b1e2f001bf8e07be7a4a3e00e5cacef324bba440",
+            "byte_size": 6663,
+            "width": 240,
+            "height": 160
+          }
+        ]
+      },
+      "latest_version": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "detail": {
+        "url": "carts/org.continue.community.games.2048-advance.08636f832a14ed4f9b541f531d51c55f7c37323dc156f60cada06bfb37883f81.json",
+        "sha256": "sha256:08636f832a14ed4f9b541f531d51c55f7c37323dc156f60cada06bfb37883f81",
+        "byte_size": 4581
+      }
+    }
+  ],
+  "withdrawn_artifacts": [],
+  "curation": {
+    "featured": [
+      "org.continue.community.games.tobu-tobu-girl-deluxe",
+      "org.continue.community.games.super-tilt-bro",
+      "org.continue.community.games.miniplanets-remix",
+      "org.continue.community.games.2048-advance"
+    ],
+    "order": [
+      "org.continue.community.games.tobu-tobu-girl-deluxe",
+      "org.continue.community.games.super-tilt-bro",
+      "org.continue.community.games.miniplanets-remix",
+      "org.continue.community.games.2048-advance"
+    ]
+  },
+  "revision": "02fc4fee55e551552053dd121e9df958df4c9c30f343ea844f9fe9a920872736"
+}

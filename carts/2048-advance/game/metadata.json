@@ -1,0 +1,48 @@
+{
+  "schema": "continue.game-data.v1",
+  "games": [
+    {
+      "sha256": "6c6cfe318b1c724a29c5e08516a15e5ace354e32b2a04a08d388cfeb4c65ee58",
+      "platform": "gba",
+      "title": "2048 Advance",
+      "rom": "2048.gba",
+      "fields": {
+        "summary": "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。",
+        "developer": "Basil Termini; Carsten Teibes",
+        "genre": "Puzzle",
+        "players": "1",
+        "year": "2024"
+      },
+      "media": [
+        {
+          "path": "media/box-art.png",
+          "sha256": "08d82b11b2f58485ee9bd028572b769cfa17a12d4d43591cbdef4d8299c365a8",
+          "purpose": "cover",
+          "source_url": "https://basil-termini.itch.io/2048-advance",
+          "caption": "2048 Advance"
+        },
+        {
+          "path": "media/screenshot-1.png",
+          "sha256": "ac9c4622cebe73ac399ab8d77aeb6af00ce57d5ed7ebd34b82603533710571f5",
+          "purpose": "screenshot",
+          "source_url": "https://basil-termini.itch.io/2048-advance",
+          "caption": "2048 Advance"
+        },
+        {
+          "path": "media/screenshot-2.png",
+          "sha256": "7e4851b1a39e17b65d39ede2c451e3dde4c42c5dce4bc6045d296bd4612c79d2",
+          "purpose": "screenshot",
+          "source_url": "https://basil-termini.itch.io/2048-advance",
+          "caption": "2048 Advance"
+        },
+        {
+          "path": "media/screenshot-3.png",
+          "sha256": "792ee53c641a6fdef4753f63b1e2f001bf8e07be7a4a3e00e5cacef324bba440",
+          "purpose": "screenshot",
+          "source_url": "https://basil-termini.itch.io/2048-advance",
+          "caption": "2048 Advance"
+        }
+      ]
+    }
+  ]
+}

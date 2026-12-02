@@ -1,0 +1,12 @@
+schema = "continue.resource.v1"
+type = "content"
+id = "org.continue.resource.game.super-tilt-bro"
+name = "Super Tilt Bro."
+version = "1.1.0"
+author = "Sylvain Gadrat and contributors"
+license = "WTFPL"
+description = "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。"
+entrypoint = "super-tilt-bro-1.1.nes"
+[content]
+platform = "nes"
+metadata_pack = "metadata.json"

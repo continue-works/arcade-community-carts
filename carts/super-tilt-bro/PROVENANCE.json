@@ -1,0 +1,13 @@
+{
+  "schema": "continue.community-game-input.v1",
+  "game": "Super Tilt Bro.",
+  "rom_sha256": "dc3c4e68d51b703b87d3e1ec7369450f2c52f0f5c345dbc87a17f68c8dbd75ec",
+  "rom_byte_size": 40976,
+  "homepage": "https://sgadrat.itch.io/super-tilt-bro",
+  "source_repository": "https://github.com/sgadrat/super-tilt-bro",
+  "source_archive_sha256": "748666cd0c68b82719eebc9593865b9550c8905d0f31595becddcf967d327f46",
+  "source_tag": "1.1",
+  "rom_modified": false,
+  "screenshots": "Continue Dash / macOS arm64 / software libretro",
+  "credits": "CREDITS.md"
+}

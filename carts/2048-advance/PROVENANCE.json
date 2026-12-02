@@ -1,0 +1,13 @@
+{
+  "schema": "continue.community-game-input.v1",
+  "game": "2048 Advance",
+  "rom_sha256": "6c6cfe318b1c724a29c5e08516a15e5ace354e32b2a04a08d388cfeb4c65ee58",
+  "rom_byte_size": 262144,
+  "homepage": "https://basil-termini.itch.io/2048-advance",
+  "source_repository": "https://github.com/Paperdomo101/2048-GBA",
+  "source_archive_sha256": "19671a9e5cb45cda42b846e7cef8efe8e9876276e69bd28b5afd315fab484ef2",
+  "source_tag": null,
+  "rom_modified": false,
+  "screenshots": "Continue Dash / macOS arm64 / software libretro",
+  "credits": "CREDITS.md"
+}

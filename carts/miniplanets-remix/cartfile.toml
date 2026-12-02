@@ -1,0 +1,22 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.community.games.miniplanets-remix"
+name = { "zh-CN" = "Miniplanets REMIX", en = "Miniplanets REMIX" }
+summary = { "zh-CN" = "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。", en = "Explore tiny wrapping planets, collect keys and crystals, and rescue Qisha's children." }
+default_locale = "zh-CN"
+tags = ["homebrew", "game", "md", "single-player"]
+version = "1.0.0"
+author = "Javier Degirolmo (Sik)"
+publisher = "Continue"
+description = "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。"
+[presentation]
+icon = "game/media/icon.png"
+cover = "game/media/cover.png"
+screenshots = ["game/media/screenshot-1.png", "game/media/screenshot-2.png", "game/media/screenshot-3.png"]
+[links]
+homepage = "https://sik.itch.io/miniplanets"
+source = "https://github.com/sikthehedgehog/miniplanets"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+[include]
+paths = ["game/", "README.md", "CREDITS.md", "RELEASE_NOTES.md", "PROVENANCE.json", "LICENSES/"]

@@ -1,0 +1,48 @@
+{
+  "schema": "continue.game-data.v1",
+  "games": [
+    {
+      "sha256": "0a0e8018dbbc8d7f8cd99f05e7cdc7b4cc9e358ecfe9377ebfb2291a84c6e310",
+      "platform": "gbc",
+      "title": "Tobu Tobu Girl Deluxe",
+      "rom": "tobudx.gb",
+      "fields": {
+        "summary": "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。",
+        "developer": "Tangram Games; potato-tan",
+        "genre": "Platformer",
+        "players": "1",
+        "year": "2019"
+      },
+      "media": [
+        {
+          "path": "media/box-art.png",
+          "sha256": "91125f2945162fe7d9fa3c5f42e298b7c38ed4220244bc8d7bdec6227e8f814d",
+          "purpose": "cover",
+          "source_url": "https://tangramgames.dk/tobutobugirldx/",
+          "caption": "Tobu Tobu Girl Deluxe"
+        },
+        {
+          "path": "media/screenshot-1.png",
+          "sha256": "b8a43d212d4e70c55f40907a6674d2ef6266d5b939d04c905dd68348f4eec856",
+          "purpose": "screenshot",
+          "source_url": "https://tangramgames.dk/tobutobugirldx/",
+          "caption": "Tobu Tobu Girl Deluxe"
+        },
+        {
+          "path": "media/screenshot-2.png",
+          "sha256": "19a6cd041668980b946c99c4e66e843ad9ea6c0459ec7af3de290a2b9a80825b",
+          "purpose": "screenshot",
+          "source_url": "https://tangramgames.dk/tobutobugirldx/",
+          "caption": "Tobu Tobu Girl Deluxe"
+        },
+        {
+          "path": "media/screenshot-3.png",
+          "sha256": "7a76d2d12f22c85f8ccf67226ad89f6415fb20ab0d9c02ddd698f27ec106ee44",
+          "purpose": "screenshot",
+          "source_url": "https://tangramgames.dk/tobutobugirldx/",
+          "caption": "Tobu Tobu Girl Deluxe"
+        }
+      ]
+    }
+  ]
+}

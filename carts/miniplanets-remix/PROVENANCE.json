@@ -1,0 +1,13 @@
+{
+  "schema": "continue.community-game-input.v1",
+  "game": "Miniplanets REMIX",
+  "rom_sha256": "e8aee1b9fedca87b638a7624709d7f6e1a2aff8a5222083346d1cd63963acbe7",
+  "rom_byte_size": 524288,
+  "homepage": "https://sik.itch.io/miniplanets",
+  "source_repository": "https://github.com/sikthehedgehog/miniplanets",
+  "source_archive_sha256": "ef64e5777fbac07f76044ff5733e74e67cacf3cefa24bb3f3c4279cd054a688a",
+  "source_tag": null,
+  "rom_modified": false,
+  "screenshots": "Continue Dash / macOS arm64 / software libretro",
+  "credits": "CREDITS.md"
+}

@@ -1,0 +1,12 @@
+schema = "continue.resource.v1"
+type = "content"
+id = "org.continue.resource.game.2048-advance"
+name = "2048 Advance"
+version = "1.3.1"
+author = "Basil Termini; Carsten Teibes"
+license = "CC0-1.0 AND MIT AND ISC AND MPL-2.0"
+description = "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。"
+entrypoint = "2048.gba"
+[content]
+platform = "gba"
+metadata_pack = "metadata.json"

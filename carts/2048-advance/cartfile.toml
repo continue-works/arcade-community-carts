@@ -1,0 +1,22 @@
+schema = "continue.cartfile.v2"
+id = "org.continue.community.games.2048-advance"
+name = { "zh-CN" = "2048 Advance", en = "2048 Advance" }
+summary = { "zh-CN" = "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。", en = "Merge matching tiles with the directional pad, reach 2048, and save your board for later." }
+default_locale = "zh-CN"
+tags = ["homebrew", "game", "gba", "single-player"]
+version = "1.0.0"
+author = "Basil Termini; Carsten Teibes"
+publisher = "Continue"
+description = "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。"
+[presentation]
+icon = "game/media/icon.png"
+cover = "game/media/cover.png"
+screenshots = ["game/media/screenshot-1.png", "game/media/screenshot-2.png", "game/media/screenshot-3.png"]
+[links]
+homepage = "https://basil-termini.itch.io/2048-advance"
+source = "https://github.com/Paperdomo101/2048-GBA"
+[artifact]
+format = "cart.zip.v1"
+[artifact.target]
+[include]
+paths = ["game/", "README.md", "CREDITS.md", "RELEASE_NOTES.md", "PROVENANCE.json", "LICENSES/", "third-party-source/"]

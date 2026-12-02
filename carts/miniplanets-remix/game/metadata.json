@@ -1,0 +1,48 @@
+{
+  "schema": "continue.game-data.v1",
+  "games": [
+    {
+      "sha256": "e8aee1b9fedca87b638a7624709d7f6e1a2aff8a5222083346d1cd63963acbe7",
+      "platform": "md",
+      "title": "Miniplanets REMIX",
+      "rom": "miniplanets-remix-rev04.bin",
+      "fields": {
+        "summary": "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。",
+        "developer": "Javier Degirolmo (Sik)",
+        "genre": "Platformer",
+        "players": "1",
+        "year": "2016"
+      },
+      "media": [
+        {
+          "path": "media/box-art.png",
+          "sha256": "9908c4d1db063d8b179b707f31351d7fc71e3101cc9689f7bd9706dd231a39d6",
+          "purpose": "cover",
+          "source_url": "https://sik.itch.io/miniplanets",
+          "caption": "Miniplanets REMIX"
+        },
+        {
+          "path": "media/screenshot-1.png",
+          "sha256": "6ff4adc39208ae609086f18de04caf781cdfb81d992a6a8579168caa36847d85",
+          "purpose": "screenshot",
+          "source_url": "https://sik.itch.io/miniplanets",
+          "caption": "Miniplanets REMIX"
+        },
+        {
+          "path": "media/screenshot-2.png",
+          "sha256": "c0a8586173213e025152950c090292f0c84874e018ee9ffb705783c3c553a516",
+          "purpose": "screenshot",
+          "source_url": "https://sik.itch.io/miniplanets",
+          "caption": "Miniplanets REMIX"
+        },
+        {
+          "path": "media/screenshot-3.png",
+          "sha256": "6d6de7b8c86520adc7545ad7a87f2849594588ad5e6f389ca7bfd9f487b4c2fd",
+          "purpose": "screenshot",
+          "source_url": "https://sik.itch.io/miniplanets",
+          "caption": "Miniplanets REMIX"
+        }
+      ]
+    }
+  ]
+}

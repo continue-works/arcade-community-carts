@@ -1,0 +1,13 @@
+{
+  "schema": "continue.community-game-input.v1",
+  "game": "Tobu Tobu Girl Deluxe",
+  "rom_sha256": "0a0e8018dbbc8d7f8cd99f05e7cdc7b4cc9e358ecfe9377ebfb2291a84c6e310",
+  "rom_byte_size": 262144,
+  "homepage": "https://tangramgames.dk/tobutobugirldx/",
+  "source_repository": "https://github.com/SimonLarsen/tobutobugirl-dx",
+  "source_archive_sha256": "25f68850244f98951442b88dc939dd31e05a4920586a8a25d643da97b5abd145",
+  "source_tag": null,
+  "rom_modified": false,
+  "screenshots": "Continue Dash / macOS arm64 / software libretro",
+  "credits": "CREDITS.md"
+}
