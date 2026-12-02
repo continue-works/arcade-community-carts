@@ -1,0 +1,131 @@
+{
+  "cart_id": "org.continue.community.games.miniplanets-remix",
+  "name": {
+    "zh-CN": "Miniplanets REMIX",
+    "en": "Miniplanets REMIX"
+  },
+  "summary": {
+    "zh-CN": "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。",
+    "en": "Explore tiny wrapping planets, collect keys and crystals, and rescue Qisha's children."
+  },
+  "default_locale": "zh-CN",
+  "tags": [
+    "homebrew",
+    "game",
+    "md",
+    "single-player"
+  ],
+  "publisher": "Continue",
+  "resource_types": [
+    "content"
+  ],
+  "updated_at": "2026-12-03T00:00:00Z",
+  "media": {
+    "icon": [
+      {
+        "url": "media/f6d9bb6993d811fa9458e95e8b79d627fea4b04a5d95691d612369ffe9736401.webp",
+        "sha256": "sha256:f6d9bb6993d811fa9458e95e8b79d627fea4b04a5d95691d612369ffe9736401",
+        "byte_size": 3120,
+        "width": 512,
+        "height": 512
+      }
+    ],
+    "cover": [
+      {
+        "url": "media/d25d02b63f128087e189d21163987c412eba9fbd5102571b414d18cec1a670b6.webp",
+        "sha256": "sha256:d25d02b63f128087e189d21163987c412eba9fbd5102571b414d18cec1a670b6",
+        "byte_size": 6548,
+        "width": 1200,
+        "height": 600
+      }
+    ],
+    "screenshots": [
+      [
+        {
+          "url": "media/9ce1519bf69d78883ab7b299b7acb18111dac5860848cd390e113c7b1bfc8ac0.webp",
+          "sha256": "sha256:9ce1519bf69d78883ab7b299b7acb18111dac5860848cd390e113c7b1bfc8ac0",
+          "byte_size": 2678,
+          "width": 320,
+          "height": 224
+        }
+      ],
+      [
+        {
+          "url": "media/1bd0df661c3172deb121b1024ceb1b4ec3d9ed6d31406fd1a7116132a29cce58.webp",
+          "sha256": "sha256:1bd0df661c3172deb121b1024ceb1b4ec3d9ed6d31406fd1a7116132a29cce58",
+          "byte_size": 2844,
+          "width": 320,
+          "height": 224
+        }
+      ],
+      [
+        {
+          "url": "media/c3d3828fa32afbd1a253b6a8fb19162f0a85233f4ae973d30d9fa0bd4528e142.webp",
+          "sha256": "sha256:c3d3828fa32afbd1a253b6a8fb19162f0a85233f4ae973d30d9fa0bd4528e142",
+          "byte_size": 2586,
+          "width": 320,
+          "height": 224
+        }
+      ]
+    ]
+  },
+  "schema": "continue.cart-detail.v2",
+  "description": "绕着小行星探索与跳跃，收集钥匙和水晶，救回被困的孩子们。",
+  "repository": {
+    "url": "https://github.com/continue-works/arcade-community-carts"
+  },
+  "readme": {
+    "url": "registry-documents/c482713be47e9d1847799bce2eafa6727549cd0bb83fc8641e867f7611b50263.md",
+    "sha256": "sha256:c482713be47e9d1847799bce2eafa6727549cd0bb83fc8641e867f7611b50263",
+    "byte_size": 525,
+    "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+  },
+  "releases": [
+    {
+      "cart_release": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "updated_at": "2026-12-03T00:00:00Z",
+      "readme": {
+        "url": "registry-documents/c482713be47e9d1847799bce2eafa6727549cd0bb83fc8641e867f7611b50263.md",
+        "sha256": "sha256:c482713be47e9d1847799bce2eafa6727549cd0bb83fc8641e867f7611b50263",
+        "byte_size": 525,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "release_notes": {
+        "url": "registry-documents/757d40cd65d320b2b2ceacca6eaa14f05bdd75fc8ac9353f72f70a6e9b8e0558.md",
+        "sha256": "sha256:757d40cd65d320b2b2ceacca6eaa14f05bdd75fc8ac9353f72f70a6e9b8e0558",
+        "byte_size": 135,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "artifacts": [
+        {
+          "cart_artifact": "artifact.d8f11e6a1a783303a952c340a84342e030a6fef7ef8166c565237524752afc02",
+          "artifact_target": {},
+          "format": "cart.zip.v1",
+          "bundle_sha256": "sha256:d8f11e6a1a783303a952c340a84342e030a6fef7ef8166c565237524752afc02",
+          "byte_size": 224382,
+          "download": {
+            "kind": "http",
+            "url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/miniplanets-remix-1.0.0.d8f11e6a1a783303a952c340a84342e030a6fef7ef8166c565237524752afc02.cart"
+          },
+          "resources": [
+            {
+              "resource_type": "content",
+              "resource_id": "org.continue.resource.game.miniplanets-remix",
+              "name": "Miniplanets REMIX",
+              "version": "1.0.4",
+              "resource_path": "game/",
+              "trust_class": "other",
+              "requires": []
+            }
+          ],
+          "author": "Javier Degirolmo (Sik)",
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cart_id": "org.continue.community.games.super-tilt-bro",
+  "name": {
+    "zh-CN": "Super Tilt Bro.",
+    "en": "Super Tilt Bro."
+  },
+  "summary": {
+    "zh-CN": "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。",
+    "en": "Jump into a compact arena and challenge a friend in a local two-player platform fighter."
+  },
+  "default_locale": "zh-CN",
+  "tags": [
+    "homebrew",
+    "game",
+    "nes",
+    "multiplayer"
+  ],
+  "publisher": "Continue",
+  "resource_types": [
+    "content"
+  ],
+  "updated_at": "2026-12-03T00:00:00Z",
+  "media": {
+    "icon": [
+      {
+        "url": "media/9ac47523e4a3be48fa3b0c036a6987c557453640ed5cae4abf01f9d8b12f4d78.webp",
+        "sha256": "sha256:9ac47523e4a3be48fa3b0c036a6987c557453640ed5cae4abf01f9d8b12f4d78",
+        "byte_size": 1738,
+        "width": 512,
+        "height": 512
+      }
+    ],
+    "cover": [
+      {
+        "url": "media/259e924303bcd80f331fa4528d698650eabd884ff3f108f86870097583ff53d5.webp",
+        "sha256": "sha256:259e924303bcd80f331fa4528d698650eabd884ff3f108f86870097583ff53d5",
+        "byte_size": 3878,
+        "width": 1200,
+        "height": 600
+      }
+    ],
+    "screenshots": [
+      [
+        {
+          "url": "media/0e453baa099901eeeb3ad91fd2a33a69048bdd108d53face0cef65375ba37664.webp",
+          "sha256": "sha256:0e453baa099901eeeb3ad91fd2a33a69048bdd108d53face0cef65375ba37664",
+          "byte_size": 970,
+          "width": 256,
+          "height": 224
+        }
+      ],
+      [
+        {
+          "url": "media/8a5adcb919f9ce26902a423a06c4e1b7f20278d38c7bb3c96a22d394ff07da47.webp",
+          "sha256": "sha256:8a5adcb919f9ce26902a423a06c4e1b7f20278d38c7bb3c96a22d394ff07da47",
+          "byte_size": 1552,
+          "width": 256,
+          "height": 224
+        }
+      ],
+      [
+        {
+          "url": "media/c8dd6376c68248473e922f259926185e783c852d54e41b252c9532e06abc67e1.webp",
+          "sha256": "sha256:c8dd6376c68248473e922f259926185e783c852d54e41b252c9532e06abc67e1",
+          "byte_size": 1496,
+          "width": 256,
+          "height": 224
+        }
+      ]
+    ]
+  },
+  "schema": "continue.cart-detail.v2",
+  "description": "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。",
+  "repository": {
+    "url": "https://github.com/continue-works/arcade-community-carts"
+  },
+  "readme": {
+    "url": "registry-documents/2a16860f7842dae1d9ca13d4e9def4c865b8810be70f2223d4c8e6828648ca89.md",
+    "sha256": "sha256:2a16860f7842dae1d9ca13d4e9def4c865b8810be70f2223d4c8e6828648ca89",
+    "byte_size": 785,
+    "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+  },
+  "releases": [
+    {
+      "cart_release": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "updated_at": "2026-12-03T00:00:00Z",
+      "readme": {
+        "url": "registry-documents/2a16860f7842dae1d9ca13d4e9def4c865b8810be70f2223d4c8e6828648ca89.md",
+        "sha256": "sha256:2a16860f7842dae1d9ca13d4e9def4c865b8810be70f2223d4c8e6828648ca89",
+        "byte_size": 785,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "release_notes": {
+        "url": "registry-documents/22b7d45ed7a31bcbc10843873cf7a91458fa9e1d786be6ddc39b358ea86e9983.md",
+        "sha256": "sha256:22b7d45ed7a31bcbc10843873cf7a91458fa9e1d786be6ddc39b358ea86e9983",
+        "byte_size": 174,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "artifacts": [
+        {
+          "cart_artifact": "artifact.97180272f4b631bfc04310aed8ff0e4904e9ee947aa535ba49be6546eaf2fd76",
+          "artifact_target": {},
+          "format": "cart.zip.v1",
+          "bundle_sha256": "sha256:97180272f4b631bfc04310aed8ff0e4904e9ee947aa535ba49be6546eaf2fd76",
+          "byte_size": 61527,
+          "download": {
+            "kind": "http",
+            "url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/super-tilt-bro-1.0.0.97180272f4b631bfc04310aed8ff0e4904e9ee947aa535ba49be6546eaf2fd76.cart"
+          },
+          "resources": [
+            {
+              "resource_type": "content",
+              "resource_id": "org.continue.resource.game.super-tilt-bro",
+              "name": "Super Tilt Bro.",
+              "version": "1.1.0",
+              "resource_path": "game/",
+              "trust_class": "other",
+              "requires": []
+            }
+          ],
+          "author": "Sylvain Gadrat and contributors",
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ]
+    }
+  ]
+}

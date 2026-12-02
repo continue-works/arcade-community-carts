@@ -29,53 +29,59 @@
       "media": {
         "icon": [
           {
-            "url": "media/fe9b4de56c05bf2ae7c2eb298324e7117a765346c78fe63c9f33e8f5ebdccf9d.png",
-            "sha256": "sha256:fe9b4de56c05bf2ae7c2eb298324e7117a765346c78fe63c9f33e8f5ebdccf9d",
-            "byte_size": 5232,
+            "url": "media/349983e015f04229197f7d651dd70ae22038968e676212ce0535d93f0dc6fb00.webp",
+            "sha256": "sha256:349983e015f04229197f7d651dd70ae22038968e676212ce0535d93f0dc6fb00",
+            "byte_size": 1544,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/6e120bb7f19d928669bb1737218e503d60cace75a2a94dd8305dd72c29d67e59.png",
-            "sha256": "sha256:6e120bb7f19d928669bb1737218e503d60cace75a2a94dd8305dd72c29d67e59",
-            "byte_size": 12436,
+            "url": "media/6a70c0ac8ac5822181fd449547c359ba5d66f5539dfdfe51e1c970d51d5d9492.webp",
+            "sha256": "sha256:6a70c0ac8ac5822181fd449547c359ba5d66f5539dfdfe51e1c970d51d5d9492",
+            "byte_size": 3644,
             "width": 1200,
             "height": 600
           }
         ],
         "screenshots": [
-          {
-            "url": "media/b8a43d212d4e70c55f40907a6674d2ef6266d5b939d04c905dd68348f4eec856.png",
-            "sha256": "sha256:b8a43d212d4e70c55f40907a6674d2ef6266d5b939d04c905dd68348f4eec856",
-            "byte_size": 5598,
-            "width": 160,
-            "height": 144
-          },
-          {
-            "url": "media/19a6cd041668980b946c99c4e66e843ad9ea6c0459ec7af3de290a2b9a80825b.png",
-            "sha256": "sha256:19a6cd041668980b946c99c4e66e843ad9ea6c0459ec7af3de290a2b9a80825b",
-            "byte_size": 6936,
-            "width": 160,
-            "height": 144
-          },
-          {
-            "url": "media/7a76d2d12f22c85f8ccf67226ad89f6415fb20ab0d9c02ddd698f27ec106ee44.png",
-            "sha256": "sha256:7a76d2d12f22c85f8ccf67226ad89f6415fb20ab0d9c02ddd698f27ec106ee44",
-            "byte_size": 4953,
-            "width": 160,
-            "height": 144
-          }
+          [
+            {
+              "url": "media/f7a984b589bc5782080e2197a9a663193329f344d4dd76febbfda9bb512f4673.webp",
+              "sha256": "sha256:f7a984b589bc5782080e2197a9a663193329f344d4dd76febbfda9bb512f4673",
+              "byte_size": 1142,
+              "width": 160,
+              "height": 144
+            }
+          ],
+          [
+            {
+              "url": "media/c42cdff4831b6cce299722ed93c39fdac717a7f8d4c8b1d1884fe6ad820a16b8.webp",
+              "sha256": "sha256:c42cdff4831b6cce299722ed93c39fdac717a7f8d4c8b1d1884fe6ad820a16b8",
+              "byte_size": 1358,
+              "width": 160,
+              "height": 144
+            }
+          ],
+          [
+            {
+              "url": "media/3339d560c99cf892242ec2780e13166486c304f87bc787400b9be54e313196b8.webp",
+              "sha256": "sha256:3339d560c99cf892242ec2780e13166486c304f87bc787400b9be54e313196b8",
+              "byte_size": 1074,
+              "width": 160,
+              "height": 144
+            }
+          ]
         ]
       },
       "latest_version": "1.0.0",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.tobu-tobu-girl-deluxe.58c41d96218c5be0a2c1b3646d1892d467edd56c62b36eeb500a1bdbb3d999e2.json",
-        "sha256": "sha256:58c41d96218c5be0a2c1b3646d1892d467edd56c62b36eeb500a1bdbb3d999e2",
-        "byte_size": 4626
+        "url": "carts/org.continue.community.games.tobu-tobu-girl-deluxe.341d41cd0daf958862bff2e71df53812b91ab4395c12e721727555f938644651.json",
+        "sha256": "sha256:341d41cd0daf958862bff2e71df53812b91ab4395c12e721727555f938644651",
+        "byte_size": 4720
       }
     },
     {
@@ -103,53 +109,59 @@
       "media": {
         "icon": [
           {
-            "url": "media/24d41d22718c2569caeb1314f82ce376254b3a3e9e3fc90e0427469879650197.png",
-            "sha256": "sha256:24d41d22718c2569caeb1314f82ce376254b3a3e9e3fc90e0427469879650197",
-            "byte_size": 5435,
+            "url": "media/9ac47523e4a3be48fa3b0c036a6987c557453640ed5cae4abf01f9d8b12f4d78.webp",
+            "sha256": "sha256:9ac47523e4a3be48fa3b0c036a6987c557453640ed5cae4abf01f9d8b12f4d78",
+            "byte_size": 1738,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/1f761ea94c8711ea9fb91d0219566d1a69e9ecb80eea0a243eeb371b2b7ef897.png",
-            "sha256": "sha256:1f761ea94c8711ea9fb91d0219566d1a69e9ecb80eea0a243eeb371b2b7ef897",
-            "byte_size": 12540,
+            "url": "media/259e924303bcd80f331fa4528d698650eabd884ff3f108f86870097583ff53d5.webp",
+            "sha256": "sha256:259e924303bcd80f331fa4528d698650eabd884ff3f108f86870097583ff53d5",
+            "byte_size": 3878,
             "width": 1200,
             "height": 600
           }
         ],
         "screenshots": [
-          {
-            "url": "media/fafacfb12a3fc41a53e5dd5172313804783d52162df9bd23296e2718ca7dea9a.png",
-            "sha256": "sha256:fafacfb12a3fc41a53e5dd5172313804783d52162df9bd23296e2718ca7dea9a",
-            "byte_size": 6484,
-            "width": 256,
-            "height": 224
-          },
-          {
-            "url": "media/4faeb9d32ac05219d9c3adf68c388023ad7ceed3ba22b316918103d700ae6969.png",
-            "sha256": "sha256:4faeb9d32ac05219d9c3adf68c388023ad7ceed3ba22b316918103d700ae6969",
-            "byte_size": 14178,
-            "width": 256,
-            "height": 224
-          },
-          {
-            "url": "media/6d818200e47def7d2cd73263f63ed5793b7eeb2a6ad453adb651798b37967802.png",
-            "sha256": "sha256:6d818200e47def7d2cd73263f63ed5793b7eeb2a6ad453adb651798b37967802",
-            "byte_size": 13919,
-            "width": 256,
-            "height": 224
-          }
+          [
+            {
+              "url": "media/0e453baa099901eeeb3ad91fd2a33a69048bdd108d53face0cef65375ba37664.webp",
+              "sha256": "sha256:0e453baa099901eeeb3ad91fd2a33a69048bdd108d53face0cef65375ba37664",
+              "byte_size": 970,
+              "width": 256,
+              "height": 224
+            }
+          ],
+          [
+            {
+              "url": "media/8a5adcb919f9ce26902a423a06c4e1b7f20278d38c7bb3c96a22d394ff07da47.webp",
+              "sha256": "sha256:8a5adcb919f9ce26902a423a06c4e1b7f20278d38c7bb3c96a22d394ff07da47",
+              "byte_size": 1552,
+              "width": 256,
+              "height": 224
+            }
+          ],
+          [
+            {
+              "url": "media/c8dd6376c68248473e922f259926185e783c852d54e41b252c9532e06abc67e1.webp",
+              "sha256": "sha256:c8dd6376c68248473e922f259926185e783c852d54e41b252c9532e06abc67e1",
+              "byte_size": 1496,
+              "width": 256,
+              "height": 224
+            }
+          ]
         ]
       },
       "latest_version": "1.0.0",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.super-tilt-bro.bf8390f59137aa3bfd16cb9eebbbe6194c7500b0dbbb931100ee5308ea1457d1.json",
-        "sha256": "sha256:bf8390f59137aa3bfd16cb9eebbbe6194c7500b0dbbb931100ee5308ea1457d1",
-        "byte_size": 4590
+        "url": "carts/org.continue.community.games.super-tilt-bro.fd021a1d5faf64f8d46f64f6757437c7b77cf39a2ee2fbd06a093d2befef4031.json",
+        "sha256": "sha256:fd021a1d5faf64f8d46f64f6757437c7b77cf39a2ee2fbd06a093d2befef4031",
+        "byte_size": 4681
       }
     },
     {
@@ -177,53 +189,59 @@
       "media": {
         "icon": [
           {
-            "url": "media/54913d4c3f577c8d9c72faaa5a48a1989354d9ed14b1c16a830b2f9814fb67cd.png",
-            "sha256": "sha256:54913d4c3f577c8d9c72faaa5a48a1989354d9ed14b1c16a830b2f9814fb67cd",
-            "byte_size": 8432,
+            "url": "media/f6d9bb6993d811fa9458e95e8b79d627fea4b04a5d95691d612369ffe9736401.webp",
+            "sha256": "sha256:f6d9bb6993d811fa9458e95e8b79d627fea4b04a5d95691d612369ffe9736401",
+            "byte_size": 3120,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/22b9901cc4c9754b95ff76f15176086100005f7fa7ab0b98589a8cc5b6638e1f.png",
-            "sha256": "sha256:22b9901cc4c9754b95ff76f15176086100005f7fa7ab0b98589a8cc5b6638e1f",
-            "byte_size": 17182,
+            "url": "media/d25d02b63f128087e189d21163987c412eba9fbd5102571b414d18cec1a670b6.webp",
+            "sha256": "sha256:d25d02b63f128087e189d21163987c412eba9fbd5102571b414d18cec1a670b6",
+            "byte_size": 6548,
             "width": 1200,
             "height": 600
           }
         ],
         "screenshots": [
-          {
-            "url": "media/6ff4adc39208ae609086f18de04caf781cdfb81d992a6a8579168caa36847d85.png",
-            "sha256": "sha256:6ff4adc39208ae609086f18de04caf781cdfb81d992a6a8579168caa36847d85",
-            "byte_size": 21977,
-            "width": 320,
-            "height": 224
-          },
-          {
-            "url": "media/c0a8586173213e025152950c090292f0c84874e018ee9ffb705783c3c553a516.png",
-            "sha256": "sha256:c0a8586173213e025152950c090292f0c84874e018ee9ffb705783c3c553a516",
-            "byte_size": 23468,
-            "width": 320,
-            "height": 224
-          },
-          {
-            "url": "media/6d6de7b8c86520adc7545ad7a87f2849594588ad5e6f389ca7bfd9f487b4c2fd.png",
-            "sha256": "sha256:6d6de7b8c86520adc7545ad7a87f2849594588ad5e6f389ca7bfd9f487b4c2fd",
-            "byte_size": 22296,
-            "width": 320,
-            "height": 224
-          }
+          [
+            {
+              "url": "media/9ce1519bf69d78883ab7b299b7acb18111dac5860848cd390e113c7b1bfc8ac0.webp",
+              "sha256": "sha256:9ce1519bf69d78883ab7b299b7acb18111dac5860848cd390e113c7b1bfc8ac0",
+              "byte_size": 2678,
+              "width": 320,
+              "height": 224
+            }
+          ],
+          [
+            {
+              "url": "media/1bd0df661c3172deb121b1024ceb1b4ec3d9ed6d31406fd1a7116132a29cce58.webp",
+              "sha256": "sha256:1bd0df661c3172deb121b1024ceb1b4ec3d9ed6d31406fd1a7116132a29cce58",
+              "byte_size": 2844,
+              "width": 320,
+              "height": 224
+            }
+          ],
+          [
+            {
+              "url": "media/c3d3828fa32afbd1a253b6a8fb19162f0a85233f4ae973d30d9fa0bd4528e142.webp",
+              "sha256": "sha256:c3d3828fa32afbd1a253b6a8fb19162f0a85233f4ae973d30d9fa0bd4528e142",
+              "byte_size": 2586,
+              "width": 320,
+              "height": 224
+            }
+          ]
         ]
       },
       "latest_version": "1.0.0",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.miniplanets-remix.13f07e8336fcc84ca78119be1930c423e981eda9140a97336f3148fbf8c48666.json",
-        "sha256": "sha256:13f07e8336fcc84ca78119be1930c423e981eda9140a97336f3148fbf8c48666",
-        "byte_size": 4603
+        "url": "carts/org.continue.community.games.miniplanets-remix.4898981ccc11bb06dd50f3051992d4c0a3359e8f31799221081c1dbc2ca754cd.json",
+        "sha256": "sha256:4898981ccc11bb06dd50f3051992d4c0a3359e8f31799221081c1dbc2ca754cd",
+        "byte_size": 4694
       }
     },
     {
@@ -251,53 +269,59 @@
       "media": {
         "icon": [
           {
-            "url": "media/816d65666672d09b3e051f027d4e7fcb561225efbaba4f4e861f5f33cedc738a.png",
-            "sha256": "sha256:816d65666672d09b3e051f027d4e7fcb561225efbaba4f4e861f5f33cedc738a",
-            "byte_size": 4124,
+            "url": "media/3921e7929d58b359e636e31b1d83f574ac2f45ae1f4b447e565322cf6460a7af.webp",
+            "sha256": "sha256:3921e7929d58b359e636e31b1d83f574ac2f45ae1f4b447e565322cf6460a7af",
+            "byte_size": 1028,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/0a58e31a6c1ed45722ca0b866c22355c59a71a8e11de3514a42bed505fc25b86.png",
-            "sha256": "sha256:0a58e31a6c1ed45722ca0b866c22355c59a71a8e11de3514a42bed505fc25b86",
-            "byte_size": 13470,
+            "url": "media/d496f8b0283732f1b740a10d104eae87093144e8ff4a3c6eefe175921061fa28.webp",
+            "sha256": "sha256:d496f8b0283732f1b740a10d104eae87093144e8ff4a3c6eefe175921061fa28",
+            "byte_size": 4118,
             "width": 1200,
             "height": 600
           }
         ],
         "screenshots": [
-          {
-            "url": "media/ac9c4622cebe73ac399ab8d77aeb6af00ce57d5ed7ebd34b82603533710571f5.png",
-            "sha256": "sha256:ac9c4622cebe73ac399ab8d77aeb6af00ce57d5ed7ebd34b82603533710571f5",
-            "byte_size": 5372,
-            "width": 240,
-            "height": 160
-          },
-          {
-            "url": "media/7e4851b1a39e17b65d39ede2c451e3dde4c42c5dce4bc6045d296bd4612c79d2.png",
-            "sha256": "sha256:7e4851b1a39e17b65d39ede2c451e3dde4c42c5dce4bc6045d296bd4612c79d2",
-            "byte_size": 5924,
-            "width": 240,
-            "height": 160
-          },
-          {
-            "url": "media/792ee53c641a6fdef4753f63b1e2f001bf8e07be7a4a3e00e5cacef324bba440.png",
-            "sha256": "sha256:792ee53c641a6fdef4753f63b1e2f001bf8e07be7a4a3e00e5cacef324bba440",
-            "byte_size": 6663,
-            "width": 240,
-            "height": 160
-          }
+          [
+            {
+              "url": "media/e763cd2708f1617b3139f435347bd7e52c0ed6d4a8a3e9b383a8720dc6b9d851.webp",
+              "sha256": "sha256:e763cd2708f1617b3139f435347bd7e52c0ed6d4a8a3e9b383a8720dc6b9d851",
+              "byte_size": 822,
+              "width": 240,
+              "height": 160
+            }
+          ],
+          [
+            {
+              "url": "media/7f6300e0c4ae7ce6b6c273cc0486c79fe2006763300f0430ffe16ec509d2635b.webp",
+              "sha256": "sha256:7f6300e0c4ae7ce6b6c273cc0486c79fe2006763300f0430ffe16ec509d2635b",
+              "byte_size": 928,
+              "width": 240,
+              "height": 160
+            }
+          ],
+          [
+            {
+              "url": "media/3878797dbc88a02fccbeb36804b8d60e567962eb643df628198f29d2a2f50708.webp",
+              "sha256": "sha256:3878797dbc88a02fccbeb36804b8d60e567962eb643df628198f29d2a2f50708",
+              "byte_size": 1122,
+              "width": 240,
+              "height": 160
+            }
+          ]
         ]
       },
       "latest_version": "1.0.0",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.2048-advance.08636f832a14ed4f9b541f531d51c55f7c37323dc156f60cada06bfb37883f81.json",
-        "sha256": "sha256:08636f832a14ed4f9b541f531d51c55f7c37323dc156f60cada06bfb37883f81",
-        "byte_size": 4581
+        "url": "carts/org.continue.community.games.2048-advance.e99f10a0afae0759e00f83d28d9f8426b2f554948216cf24d02c4e24bab8a727.json",
+        "sha256": "sha256:e99f10a0afae0759e00f83d28d9f8426b2f554948216cf24d02c4e24bab8a727",
+        "byte_size": 4673
       }
     }
   ],
@@ -316,5 +340,5 @@
       "org.continue.community.games.2048-advance"
     ]
   },
-  "revision": "02fc4fee55e551552053dd121e9df958df4c9c30f343ea844f9fe9a920872736"
+  "revision": "48fcbe0c32d65ba02a86ebfc0eb9fc563af2c874f2ed7985582999447ee1fc91"
 }
