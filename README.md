@@ -2,7 +2,7 @@
 
 由 Continue 整理的四款随附游戏。保留原作名称、作者和许可；不表示原作者合作或背书。
 
-添加源：[registry.json](registry.json)。四份 Cart 均为 1.0.0，包含游戏 ROM、离线游戏资料、真实截图、封面、署名与完整许可。Super Tilt Bro. 使用作者 1.1 正式标签构建的离线版，Options 中将 PLAYER 2 设为 HUMAN。
+添加源：[Continue 社区精选入口](https://raw.githubusercontent.com/continue-works/arcade-community-carts/refs/heads/main/registry.json)。四份 Cart 均为 1.0.0，包含游戏 ROM、离线游戏资料、真实截图、封面、署名与完整许可。Super Tilt Bro. 使用作者 1.1 正式标签构建的离线版，Options 中将 PLAYER 2 设为 HUMAN。
 
 | 游戏 | 原作者 | 许可 |
 | --- | --- | --- |
