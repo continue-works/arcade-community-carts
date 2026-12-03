@@ -30,6 +30,10 @@ if [[ ! -d "$source/.git" ]]; then
   git -C "$source" submodule update --init --recursive
 fi
 [[ "$(git -C "$source" rev-parse HEAD)" == "$revision" ]] || { echo "ClownMDEmu 源码不是固定版本 $revision" >&2; exit 1; }
+patch="$(cd "$(dirname "$0")" && pwd)/patches/clownmdemu-cold-restore-colour.patch"
+if ! git -C "$source" apply --reverse --check "$patch" 2>/dev/null; then
+  git -C "$source" apply "$patch"
+fi
 cmake="$sdk/cmake/3.22.1/bin/cmake"
 "$cmake" -G Ninja -S "$source" -B "$cache/clownmdemu-build" \
   "-DCMAKE_MAKE_PROGRAM=$sdk/cmake/3.22.1/bin/ninja" "-DCMAKE_TOOLCHAIN_FILE=$ndk/build/cmake/android.toolchain.cmake" \

@@ -1,0 +1,14 @@
+diff --git a/source/libretro-interface.c b/source/libretro-interface.c
+index c85833d..f89d7ff 100644
+--- a/source/libretro-interface.c
++++ b/source/libretro-interface.c
+@@ -837,6 +837,9 @@ void retro_get_system_av_info(struct retro_system_av_info* const info)
+ 		}
+ 	}
+ 
++	/* 冷读档可能先于首帧发生，调色板必须使用已协商的像素格式。 */
++	clownmdemu_callbacks.colour_updated = fallback_colour_updated_callback;
++
+ 	/* Initialise these to avoid a division by 0 in Geometry_Export. */
+ 	Geometry_SetScreenSize((VDP_H40_SCREEN_WIDTH_IN_TILES + clownmdemu.vdp.configuration.widescreen_tiles * 2) * VDP_TILE_WIDTH, VDP_V28_SCANLINES_IN_TILES * VDP_STANDARD_TILE_HEIGHT);
+ 
