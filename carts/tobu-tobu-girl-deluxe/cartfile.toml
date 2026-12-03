@@ -1,22 +1,23 @@
 schema = "continue.cartfile.v2"
-id = "org.continue.community.games.tobu-tobu-girl-deluxe"
-name = { "zh-CN" = "Tobu Tobu Girl Deluxe", en = "Tobu Tobu Girl Deluxe" }
-summary = { "zh-CN" = "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。", en = "Bounce upwards, rescue your floating cat, and beat the clock in a colourful handheld platformer." }
-default_locale = "zh-CN"
-tags = ["homebrew", "game", "gbc", "single-player"]
-version = "1.0.0"
-author = "Tangram Games; potato-tan"
-publisher = "Continue"
-description = "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。"
-[presentation]
-icon = "game/media/icon.png"
-cover = "game/media/cover.png"
-screenshots = ["game/media/screenshot-1.png", "game/media/screenshot-2.png", "game/media/screenshot-3.png"]
-[links]
-homepage = "https://tangramgames.dk/tobutobugirldx/"
-source = "https://github.com/SimonLarsen/tobutobugirl-dx"
-[artifact]
-format = "cart.zip.v1"
-[artifact.target]
-[include]
-paths = ["game/", "README.md", "CREDITS.md", "RELEASE_NOTES.md", "PROVENANCE.json", "LICENSES/"]
+    id = "org.continue.community.games.tobu-tobu-girl-deluxe"
+    name = { "zh-CN" = "Tobu Tobu Girl Deluxe", en = "Tobu Tobu Girl Deluxe" }
+    summary = { "zh-CN" = "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。", en = "Bounce upwards, rescue your floating cat, and beat the clock in a colourful handheld platformer." }
+    default_locale = "zh-CN"
+    tags = ["homebrew", "game", "gbc", "single-player"]
+    version = "1.0.1"
+    author = "Tangram Games; potato-tan"
+    publisher = "Continue"
+    description = "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。"
+    [presentation]
+    icon = "game/media/icon.png"
+    cover = "game/media/cover.png"
+    screenshots = ["game/media/screenshot-1.png", "game/media/screenshot-2.png", "game/media/screenshot-3.png"]
+    [links]
+    homepage = "https://tangramgames.dk/tobutobugirldx/"
+    source = "https://github.com/SimonLarsen/tobutobugirl-dx"
+    [artifact]
+    format = "cart.zip.v1"
+    [artifact.target]
+    [include]
+    paths = ["game/", "README.md", "CREDITS.md", "RELEASE_NOTES.md", "PROVENANCE.json", "LICENSES/", "artwork/"]
+    

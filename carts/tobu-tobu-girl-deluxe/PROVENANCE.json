@@ -9,5 +9,67 @@
   "source_tag": null,
   "rom_modified": false,
   "screenshots": "Continue Dash / macOS arm64 / software libretro",
-  "credits": "CREDITS.md"
+  "credits": "CREDITS.md",
+  "artwork": {
+    "schema": "continue.community-artwork.v1",
+    "author": "Lukas Erritsø Hansen / Tangram Games",
+    "license": "CC-BY-4.0",
+    "source_repository": "https://github.com/SimonLarsen/tobutobugirl-dx",
+    "source_archive_sha256": "25f68850244f98951442b88dc939dd31e05a4920586a8a25d643da97b5abd145",
+    "sources": [
+      {
+        "path": "source/data/bg/titlescreen_dx.png",
+        "sha256": "f63a78d843f0a2e3d97b408fc1af75bcd1896753d3d1b3ea63609578c00a4c80",
+        "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx/blob/master/data/bg/titlescreen_dx.png"
+      },
+      {
+        "path": "source/data/bg/intro_bg_dx.png",
+        "sha256": "22cf35e47ed88e93d66d922df810eeed03a59e796bf0907cc6323ac0ebd6ac41",
+        "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx/blob/master/data/bg/intro_bg_dx.png"
+      },
+      {
+        "path": "source/data/sprite/characters.png",
+        "sha256": "4ada89f464a591ba0c389f564d0f758ddbc6beaf92d6672e0c0d52f61452573a",
+        "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx/blob/master/data/sprite/characters.png"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "88377a471e37604fa33bc0ef0295cbceca85a00543cc60f76664f53a4be70208",
+        "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx/blob/master/README.md"
+      },
+      {
+        "path": "source/data/sprite/bobblehead_dx.png",
+        "sha256": "9501b1cb4c0ed2fd361838612ba835d14e31ad8b9af9ca38adf22ea6639b1491",
+        "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx/blob/master/data/sprite/bobblehead_dx.png"
+      },
+      {
+        "path": "source/data/sprite/title_cat.png",
+        "sha256": "3e72541a4af6685957f80420268710156489dc54c5311778d38ef3f25b793a28",
+        "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx/blob/master/data/sprite/title_cat.png"
+      }
+    ],
+    "replaces_cover_sha256": "91125f2945162fe7d9fa3c5f42e298b7c38ed4220244bc8d7bdec6227e8f814d",
+    "adaptation": "Continue 使用原作仓库素材制作 SVG 竖版、横版与图标：放大、裁切、分色及排版；不使用实体发行盒绘，不增加新版角色或联机承诺。",
+    "renderer": "ImageMagick SVG rasterization",
+    "outputs": {
+      "box-art": {
+        "path": "game/media/box-art.png",
+        "sha256": "64cf70de5b7eb0f78c1c954c9d4cfd79ad70ac1fcbba628e256dada2c486688b",
+        "width": 600,
+        "height": 800
+      },
+      "cover": {
+        "path": "game/media/cover.png",
+        "sha256": "9f72be871eed7dad4e41dc73e381ccc9f353ae80bca7b02366b10f46544a0b27",
+        "width": 1200,
+        "height": 600
+      },
+      "icon": {
+        "path": "game/media/icon.png",
+        "sha256": "39e0f4ebdeda087e73d4f18908275c17fdef8f24617ca652c0bf1fc300ec1201",
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
 }

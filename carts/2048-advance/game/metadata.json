@@ -16,10 +16,11 @@
       "media": [
         {
           "path": "media/box-art.png",
-          "sha256": "08d82b11b2f58485ee9bd028572b769cfa17a12d4d43591cbdef4d8299c365a8",
+          "sha256": "f8c29378eab7b722995abcb7f54fe159c76beb9bc28121a9763b76578d6167ae",
           "purpose": "cover",
-          "source_url": "https://basil-termini.itch.io/2048-advance",
-          "caption": "2048 Advance"
+          "source_url": "https://github.com/Paperdomo101/2048-GBA",
+          "caption": "2048 Advance",
+          "replaces_sha256": "08d82b11b2f58485ee9bd028572b769cfa17a12d4d43591cbdef4d8299c365a8"
         },
         {
           "path": "media/screenshot-1.png",

@@ -1,22 +1,23 @@
 schema = "continue.cartfile.v2"
-id = "org.continue.community.games.super-tilt-bro"
-name = { "zh-CN" = "Super Tilt Bro.", en = "Super Tilt Bro." }
-summary = { "zh-CN" = "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。", en = "Jump into a compact arena and challenge a friend in a local two-player platform fighter." }
-default_locale = "zh-CN"
-tags = ["homebrew", "game", "nes", "multiplayer"]
-version = "1.0.0"
-author = "Sylvain Gadrat and contributors"
-publisher = "Continue"
-description = "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。"
-[presentation]
-icon = "game/media/icon.png"
-cover = "game/media/cover.png"
-screenshots = ["game/media/screenshot-1.png", "game/media/screenshot-2.png", "game/media/screenshot-3.png"]
-[links]
-homepage = "https://sgadrat.itch.io/super-tilt-bro"
-source = "https://github.com/sgadrat/super-tilt-bro"
-[artifact]
-format = "cart.zip.v1"
-[artifact.target]
-[include]
-paths = ["game/", "README.md", "CREDITS.md", "RELEASE_NOTES.md", "PROVENANCE.json", "LICENSES/"]
+    id = "org.continue.community.games.super-tilt-bro"
+    name = { "zh-CN" = "Super Tilt Bro.", en = "Super Tilt Bro." }
+    summary = { "zh-CN" = "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。", en = "Jump into a compact arena and challenge a friend in a local two-player platform fighter." }
+    default_locale = "zh-CN"
+    tags = ["homebrew", "game", "nes", "multiplayer"]
+    version = "1.0.1"
+    author = "Sylvain Gadrat and contributors"
+    publisher = "Continue"
+    description = "在小小的竞技场里跳跃与对抗，和朋友来一场同屏双人较量。"
+    [presentation]
+    icon = "game/media/icon.png"
+    cover = "game/media/cover.png"
+    screenshots = ["game/media/screenshot-1.png", "game/media/screenshot-2.png", "game/media/screenshot-3.png"]
+    [links]
+    homepage = "https://sgadrat.itch.io/super-tilt-bro"
+    source = "https://github.com/sgadrat/super-tilt-bro"
+    [artifact]
+    format = "cart.zip.v1"
+    [artifact.target]
+    [include]
+    paths = ["game/", "README.md", "CREDITS.md", "RELEASE_NOTES.md", "PROVENANCE.json", "LICENSES/", "artwork/"]
+    

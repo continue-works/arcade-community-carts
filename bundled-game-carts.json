@@ -1,0 +1,49 @@
+{
+  "schema": "continue.bundled-game-carts.v1",
+  "carts": [
+    {
+      "cart_id": "org.continue.community.games.tobu-tobu-girl-deluxe",
+      "version": "1.0.1",
+      "bundle_sha256": "875781393f29ca74807686d2a70647d82dbeef1de45284caa909c77460dda7ec",
+      "bundle_byte_size": 566723,
+      "bundle_url": "crates/continue-application/assets/bundled-game-carts/tobu-tobu-girl-deluxe-1.0.1.cart",
+      "download_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/tobu-tobu-girl-deluxe-1.0.1.875781393f29ca74807686d2a70647d82dbeef1de45284caa909c77460dda7ec.cart",
+      "kind": "content",
+      "rom_sha256": "0a0e8018dbbc8d7f8cd99f05e7cdc7b4cc9e358ecfe9377ebfb2291a84c6e310",
+      "upstream": "https://tangramgames.dk/tobutobugirldx/"
+    },
+    {
+      "cart_id": "org.continue.community.games.super-tilt-bro",
+      "version": "1.0.1",
+      "bundle_sha256": "1bd879876b9a9a735479006642f4feda0135dac13bc099c7ab1243b5bc146e38",
+      "bundle_byte_size": 131836,
+      "bundle_url": "crates/continue-application/assets/bundled-game-carts/super-tilt-bro-1.0.1.cart",
+      "download_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/super-tilt-bro-1.0.1.1bd879876b9a9a735479006642f4feda0135dac13bc099c7ab1243b5bc146e38.cart",
+      "kind": "content",
+      "rom_sha256": "dc3c4e68d51b703b87d3e1ec7369450f2c52f0f5c345dbc87a17f68c8dbd75ec",
+      "upstream": "https://sgadrat.itch.io/super-tilt-bro"
+    },
+    {
+      "cart_id": "org.continue.community.games.miniplanets-remix",
+      "version": "1.0.1",
+      "bundle_sha256": "2635d1a58a0f8eb640916eb8550a57f044a36223c91470020e634aff74286dfb",
+      "bundle_byte_size": 298264,
+      "bundle_url": "crates/continue-application/assets/bundled-game-carts/miniplanets-remix-1.0.1.cart",
+      "download_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/miniplanets-remix-1.0.1.2635d1a58a0f8eb640916eb8550a57f044a36223c91470020e634aff74286dfb.cart",
+      "kind": "content",
+      "rom_sha256": "e8aee1b9fedca87b638a7624709d7f6e1a2aff8a5222083346d1cd63963acbe7",
+      "upstream": "https://sik.itch.io/miniplanets"
+    },
+    {
+      "cart_id": "org.continue.community.games.2048-advance",
+      "version": "1.0.1",
+      "bundle_sha256": "94fe84f64e1090a7e7aa26bdca7feeb62aee824d9bf65da841a1a95dd6cb5989",
+      "bundle_byte_size": 436798,
+      "bundle_url": "crates/continue-application/assets/bundled-game-carts/2048-advance-1.0.1.cart",
+      "download_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/2048-advance-1.0.1.94fe84f64e1090a7e7aa26bdca7feeb62aee824d9bf65da841a1a95dd6cb5989.cart",
+      "kind": "content",
+      "rom_sha256": "6c6cfe318b1c724a29c5e08516a15e5ace354e32b2a04a08d388cfeb4c65ee58",
+      "upstream": "https://basil-termini.itch.io/2048-advance"
+    }
+  ]
+}

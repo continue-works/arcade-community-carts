@@ -1,0 +1,47 @@
+{
+  "schema": "continue.community-artwork.v1",
+  "author": "Basil Termini",
+  "license": "CC0-1.0",
+  "source_repository": "https://github.com/Paperdomo101/2048-GBA",
+  "source_archive_sha256": "19671a9e5cb45cda42b846e7cef8efe8e9876276e69bd28b5afd315fab484ef2",
+  "sources": [
+    {
+      "path": "source/graphics/titlebg0.png",
+      "sha256": "7ef944e6f102996203c91fdfcffae2928ce4421645802a24d531bba71e3d75ed",
+      "source_url": "https://github.com/Paperdomo101/2048-GBA/blob/main/graphics/titlebg0.png"
+    },
+    {
+      "path": "source/graphics/sprites.png",
+      "sha256": "5ff5ef4fab409ae8207e0b6b6cc16519303e7cf9e745a776a5ba5ab251ab37ae",
+      "source_url": "https://github.com/Paperdomo101/2048-GBA/blob/main/graphics/sprites.png"
+    },
+    {
+      "path": "source/LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "source_url": "https://github.com/Paperdomo101/2048-GBA/blob/main/LICENSE"
+    }
+  ],
+  "replaces_cover_sha256": "08d82b11b2f58485ee9bd028572b769cfa17a12d4d43591cbdef4d8299c365a8",
+  "adaptation": "Continue 使用原作仓库素材制作 SVG 竖版、横版与图标：放大、裁切、分色及排版；不使用实体发行盒绘，不增加新版角色或联机承诺。",
+  "renderer": "ImageMagick SVG rasterization",
+  "outputs": {
+    "box-art": {
+      "path": "game/media/box-art.png",
+      "sha256": "f8c29378eab7b722995abcb7f54fe159c76beb9bc28121a9763b76578d6167ae",
+      "width": 600,
+      "height": 800
+    },
+    "cover": {
+      "path": "game/media/cover.png",
+      "sha256": "03092f79afab0525e336679619d73a20c3da04064642ef65baebafe90ed3569b",
+      "width": 1200,
+      "height": 600
+    },
+    "icon": {
+      "path": "game/media/icon.png",
+      "sha256": "eb1c14869aaed8504690a8d9f318d9fae6ba607be26e6eee77284951ef159a59",
+      "width": 512,
+      "height": 512
+    }
+  }
+}

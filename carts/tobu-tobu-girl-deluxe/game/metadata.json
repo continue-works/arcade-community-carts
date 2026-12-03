@@ -16,10 +16,11 @@
       "media": [
         {
           "path": "media/box-art.png",
-          "sha256": "91125f2945162fe7d9fa3c5f42e298b7c38ed4220244bc8d7bdec6227e8f814d",
+          "sha256": "64cf70de5b7eb0f78c1c954c9d4cfd79ad70ac1fcbba628e256dada2c486688b",
           "purpose": "cover",
-          "source_url": "https://tangramgames.dk/tobutobugirldx/",
-          "caption": "Tobu Tobu Girl Deluxe"
+          "source_url": "https://github.com/SimonLarsen/tobutobugirl-dx",
+          "caption": "Tobu Tobu Girl Deluxe",
+          "replaces_sha256": "91125f2945162fe7d9fa3c5f42e298b7c38ed4220244bc8d7bdec6227e8f814d"
         },
         {
           "path": "media/screenshot-1.png",

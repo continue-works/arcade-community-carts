@@ -29,18 +29,18 @@
       "media": {
         "icon": [
           {
-            "url": "media/349983e015f04229197f7d651dd70ae22038968e676212ce0535d93f0dc6fb00.webp",
-            "sha256": "sha256:349983e015f04229197f7d651dd70ae22038968e676212ce0535d93f0dc6fb00",
-            "byte_size": 1544,
+            "url": "media/bc5ec95aa7ca3ee1ea3d8b8e1e89a289bab59787ed617e8682c9ce950ecaf005.webp",
+            "sha256": "sha256:bc5ec95aa7ca3ee1ea3d8b8e1e89a289bab59787ed617e8682c9ce950ecaf005",
+            "byte_size": 23752,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/6a70c0ac8ac5822181fd449547c359ba5d66f5539dfdfe51e1c970d51d5d9492.webp",
-            "sha256": "sha256:6a70c0ac8ac5822181fd449547c359ba5d66f5539dfdfe51e1c970d51d5d9492",
-            "byte_size": 3644,
+            "url": "media/a2d1ebe62ef1217246080850c02a13a8d9530a549380a25f1d3424da827e44f1.webp",
+            "sha256": "sha256:a2d1ebe62ef1217246080850c02a13a8d9530a549380a25f1d3424da827e44f1",
+            "byte_size": 60428,
             "width": 1200,
             "height": 600
           }
@@ -75,13 +75,13 @@
           ]
         ]
       },
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.1",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.tobu-tobu-girl-deluxe.341d41cd0daf958862bff2e71df53812b91ab4395c12e721727555f938644651.json",
-        "sha256": "sha256:341d41cd0daf958862bff2e71df53812b91ab4395c12e721727555f938644651",
-        "byte_size": 4720
+        "url": "carts/org.continue.community.games.tobu-tobu-girl-deluxe.48a8b34d0c5889dc936e3a2a9adbbc42e54d6e4ac570cc9148167e231839a5ab.json",
+        "sha256": "sha256:48a8b34d0c5889dc936e3a2a9adbbc42e54d6e4ac570cc9148167e231839a5ab",
+        "byte_size": 6717
       }
     },
     {
@@ -109,18 +109,18 @@
       "media": {
         "icon": [
           {
-            "url": "media/9ac47523e4a3be48fa3b0c036a6987c557453640ed5cae4abf01f9d8b12f4d78.webp",
-            "sha256": "sha256:9ac47523e4a3be48fa3b0c036a6987c557453640ed5cae4abf01f9d8b12f4d78",
-            "byte_size": 1738,
+            "url": "media/83fcf7021468f26a39078c476688a794cb83e5273ecf51f0a1f8fee518a74cbf.webp",
+            "sha256": "sha256:83fcf7021468f26a39078c476688a794cb83e5273ecf51f0a1f8fee518a74cbf",
+            "byte_size": 1220,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/259e924303bcd80f331fa4528d698650eabd884ff3f108f86870097583ff53d5.webp",
-            "sha256": "sha256:259e924303bcd80f331fa4528d698650eabd884ff3f108f86870097583ff53d5",
-            "byte_size": 3878,
+            "url": "media/ef6922ef738390680b24367369fb7b479cd11fe88c60c64671b227563cc343a5.webp",
+            "sha256": "sha256:ef6922ef738390680b24367369fb7b479cd11fe88c60c64671b227563cc343a5",
+            "byte_size": 6090,
             "width": 1200,
             "height": 600
           }
@@ -155,13 +155,13 @@
           ]
         ]
       },
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.1",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.super-tilt-bro.fd021a1d5faf64f8d46f64f6757437c7b77cf39a2ee2fbd06a093d2befef4031.json",
-        "sha256": "sha256:fd021a1d5faf64f8d46f64f6757437c7b77cf39a2ee2fbd06a093d2befef4031",
-        "byte_size": 4681
+        "url": "carts/org.continue.community.games.super-tilt-bro.e47c9a0cf5a3954315f1065aaef056b684690397caa227a068771a318909b431.json",
+        "sha256": "sha256:e47c9a0cf5a3954315f1065aaef056b684690397caa227a068771a318909b431",
+        "byte_size": 6662
       }
     },
     {
@@ -189,18 +189,18 @@
       "media": {
         "icon": [
           {
-            "url": "media/f6d9bb6993d811fa9458e95e8b79d627fea4b04a5d95691d612369ffe9736401.webp",
-            "sha256": "sha256:f6d9bb6993d811fa9458e95e8b79d627fea4b04a5d95691d612369ffe9736401",
-            "byte_size": 3120,
+            "url": "media/911944d3deb9b54d5311fdc886a54255e10b992dd13d4ee24b48f6f3eadaf6fd.webp",
+            "sha256": "sha256:911944d3deb9b54d5311fdc886a54255e10b992dd13d4ee24b48f6f3eadaf6fd",
+            "byte_size": 2424,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/d25d02b63f128087e189d21163987c412eba9fbd5102571b414d18cec1a670b6.webp",
-            "sha256": "sha256:d25d02b63f128087e189d21163987c412eba9fbd5102571b414d18cec1a670b6",
-            "byte_size": 6548,
+            "url": "media/9e04d2340627ead584953aeed2754581c2e1b6e6c2519552d39b3fa3bff473ce.webp",
+            "sha256": "sha256:9e04d2340627ead584953aeed2754581c2e1b6e6c2519552d39b3fa3bff473ce",
+            "byte_size": 8360,
             "width": 1200,
             "height": 600
           }
@@ -235,13 +235,13 @@
           ]
         ]
       },
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.1",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.miniplanets-remix.4898981ccc11bb06dd50f3051992d4c0a3359e8f31799221081c1dbc2ca754cd.json",
-        "sha256": "sha256:4898981ccc11bb06dd50f3051992d4c0a3359e8f31799221081c1dbc2ca754cd",
-        "byte_size": 4694
+        "url": "carts/org.continue.community.games.miniplanets-remix.2c1d494a59fdf06e32814236a2bb76577cddc5cb848408d1c895754cc7b1303e.json",
+        "sha256": "sha256:2c1d494a59fdf06e32814236a2bb76577cddc5cb848408d1c895754cc7b1303e",
+        "byte_size": 6674
       }
     },
     {
@@ -269,18 +269,18 @@
       "media": {
         "icon": [
           {
-            "url": "media/3921e7929d58b359e636e31b1d83f574ac2f45ae1f4b447e565322cf6460a7af.webp",
-            "sha256": "sha256:3921e7929d58b359e636e31b1d83f574ac2f45ae1f4b447e565322cf6460a7af",
-            "byte_size": 1028,
+            "url": "media/69f260c8fcbea292a76a8e44555a5db9e6c14fc927f6abbf8f35f01ad4ddeb7e.webp",
+            "sha256": "sha256:69f260c8fcbea292a76a8e44555a5db9e6c14fc927f6abbf8f35f01ad4ddeb7e",
+            "byte_size": 10062,
             "width": 512,
             "height": 512
           }
         ],
         "cover": [
           {
-            "url": "media/d496f8b0283732f1b740a10d104eae87093144e8ff4a3c6eefe175921061fa28.webp",
-            "sha256": "sha256:d496f8b0283732f1b740a10d104eae87093144e8ff4a3c6eefe175921061fa28",
-            "byte_size": 4118,
+            "url": "media/e022553ab7e5ca5bcd8d10da2f15667d7a84a8489dbe9f0150ef63391251e4dc.webp",
+            "sha256": "sha256:e022553ab7e5ca5bcd8d10da2f15667d7a84a8489dbe9f0150ef63391251e4dc",
+            "byte_size": 31180,
             "width": 1200,
             "height": 600
           }
@@ -315,13 +315,13 @@
           ]
         ]
       },
-      "latest_version": "1.0.0",
+      "latest_version": "1.0.1",
       "prerelease": false,
       "published_at": "2026-12-03T00:00:00Z",
       "detail": {
-        "url": "carts/org.continue.community.games.2048-advance.e99f10a0afae0759e00f83d28d9f8426b2f554948216cf24d02c4e24bab8a727.json",
-        "sha256": "sha256:e99f10a0afae0759e00f83d28d9f8426b2f554948216cf24d02c4e24bab8a727",
-        "byte_size": 4673
+        "url": "carts/org.continue.community.games.2048-advance.47f21b8336031e6dd509c660425b61a6f7db247aa994bd36aceacf290838b766.json",
+        "sha256": "sha256:47f21b8336031e6dd509c660425b61a6f7db247aa994bd36aceacf290838b766",
+        "byte_size": 6647
       }
     }
   ],
@@ -340,5 +340,5 @@
       "org.continue.community.games.2048-advance"
     ]
   },
-  "revision": "48fcbe0c32d65ba02a86ebfc0eb9fc563af2c874f2ed7985582999447ee1fc91"
+  "revision": "8cf413b52b651d04766fbdb268cec1b8f2b138268ca60099aece7868a3f8e920"
 }

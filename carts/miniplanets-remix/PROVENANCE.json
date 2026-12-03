@@ -9,5 +9,57 @@
   "source_tag": null,
   "rom_modified": false,
   "screenshots": "Continue Dash / macOS arm64 / software libretro",
-  "credits": "CREDITS.md"
+  "credits": "CREDITS.md",
+  "artwork": {
+    "schema": "continue.community-artwork.v1",
+    "author": "Javier Degirolmo (Sik)",
+    "license": "Zlib",
+    "source_repository": "https://github.com/sikthehedgehog/miniplanets",
+    "source_archive_sha256": "ef64e5777fbac07f76044ff5733e74e67cacf3cefa24bb3f3c4279cd054a688a",
+    "sources": [
+      {
+        "path": "source/src-data/qisha/side.png",
+        "sha256": "05d7e2222665d06b5adeb5a1a71f54ffeba11046a1ef2d8c0b8317e71c667fb9",
+        "source_url": "https://github.com/sikthehedgehog/miniplanets/blob/master/src-data/qisha/side.png"
+      },
+      {
+        "path": "source/src-data/title/miniplanets.png",
+        "sha256": "0497ca8f9d5e1d8974624b31b801390ca26e3631a0de7bd4920cbd31ff48834b",
+        "source_url": "https://github.com/sikthehedgehog/miniplanets/blob/master/src-data/title/miniplanets.png"
+      },
+      {
+        "path": "source/src-data/title/remix_ver.png",
+        "sha256": "7c93310e684090311a98115cfec0d29e5e8b2c8462e398005f310de94d395daa",
+        "source_url": "https://github.com/sikthehedgehog/miniplanets/blob/master/src-data/title/remix_ver.png"
+      },
+      {
+        "path": "source/LICENSE.txt",
+        "sha256": "1587f53da5e65656685332fbc1146fa31566d286f5ec6f976fc4674a4b1e3fe5",
+        "source_url": "https://github.com/sikthehedgehog/miniplanets/blob/master/LICENSE.txt"
+      }
+    ],
+    "replaces_cover_sha256": "9908c4d1db063d8b179b707f31351d7fc71e3101cc9689f7bd9706dd231a39d6",
+    "adaptation": "Continue 使用原作仓库素材制作 SVG 竖版、横版与图标：放大、裁切、分色及排版；不使用实体发行盒绘，不增加新版角色或联机承诺。",
+    "renderer": "ImageMagick SVG rasterization",
+    "outputs": {
+      "box-art": {
+        "path": "game/media/box-art.png",
+        "sha256": "0453e23d891a3cbf29837110b1fc110d48416fe81499d8a87d7cdf587bbe75b6",
+        "width": 600,
+        "height": 800
+      },
+      "cover": {
+        "path": "game/media/cover.png",
+        "sha256": "e8c10074d740abc0f75dc2d3a64b01d88cb1974c6a90cbc83b560d0e2d426480",
+        "width": 1200,
+        "height": 600
+      },
+      "icon": {
+        "path": "game/media/icon.png",
+        "sha256": "09ce0a95dc1ecbf343b5d0836c16c0fbe8fb12162a90d10786c87ae17075792e",
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
 }

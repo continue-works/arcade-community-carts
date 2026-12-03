@@ -1,0 +1,177 @@
+{
+  "cart_id": "org.continue.community.games.tobu-tobu-girl-deluxe",
+  "name": {
+    "zh-CN": "Tobu Tobu Girl Deluxe",
+    "en": "Tobu Tobu Girl Deluxe"
+  },
+  "summary": {
+    "zh-CN": "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。",
+    "en": "Bounce upwards, rescue your floating cat, and beat the clock in a colourful handheld platformer."
+  },
+  "default_locale": "zh-CN",
+  "tags": [
+    "homebrew",
+    "game",
+    "gbc",
+    "single-player"
+  ],
+  "publisher": "Continue",
+  "resource_types": [
+    "content"
+  ],
+  "updated_at": "2026-12-03T00:00:00Z",
+  "media": {
+    "icon": [
+      {
+        "url": "media/bc5ec95aa7ca3ee1ea3d8b8e1e89a289bab59787ed617e8682c9ce950ecaf005.webp",
+        "sha256": "sha256:bc5ec95aa7ca3ee1ea3d8b8e1e89a289bab59787ed617e8682c9ce950ecaf005",
+        "byte_size": 23752,
+        "width": 512,
+        "height": 512
+      }
+    ],
+    "cover": [
+      {
+        "url": "media/a2d1ebe62ef1217246080850c02a13a8d9530a549380a25f1d3424da827e44f1.webp",
+        "sha256": "sha256:a2d1ebe62ef1217246080850c02a13a8d9530a549380a25f1d3424da827e44f1",
+        "byte_size": 60428,
+        "width": 1200,
+        "height": 600
+      }
+    ],
+    "screenshots": [
+      [
+        {
+          "url": "media/f7a984b589bc5782080e2197a9a663193329f344d4dd76febbfda9bb512f4673.webp",
+          "sha256": "sha256:f7a984b589bc5782080e2197a9a663193329f344d4dd76febbfda9bb512f4673",
+          "byte_size": 1142,
+          "width": 160,
+          "height": 144
+        }
+      ],
+      [
+        {
+          "url": "media/c42cdff4831b6cce299722ed93c39fdac717a7f8d4c8b1d1884fe6ad820a16b8.webp",
+          "sha256": "sha256:c42cdff4831b6cce299722ed93c39fdac717a7f8d4c8b1d1884fe6ad820a16b8",
+          "byte_size": 1358,
+          "width": 160,
+          "height": 144
+        }
+      ],
+      [
+        {
+          "url": "media/3339d560c99cf892242ec2780e13166486c304f87bc787400b9be54e313196b8.webp",
+          "sha256": "sha256:3339d560c99cf892242ec2780e13166486c304f87bc787400b9be54e313196b8",
+          "byte_size": 1074,
+          "width": 160,
+          "height": 144
+        }
+      ]
+    ]
+  },
+  "schema": "continue.cart-detail.v2",
+  "description": "踩着敌人向上跳，找回飞走的小猫，挑战更快的通关时间。",
+  "repository": {
+    "url": "https://github.com/continue-works/arcade-community-carts"
+  },
+  "readme": {
+    "url": "registry-documents/152570fab337c9bbec6e154c1f87117984499c89822481b51c81c4126e82d82c.md",
+    "sha256": "sha256:152570fab337c9bbec6e154c1f87117984499c89822481b51c81c4126e82d82c",
+    "byte_size": 539,
+    "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+  },
+  "releases": [
+    {
+      "cart_release": "1.0.1",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "updated_at": "2026-12-03T00:00:00Z",
+      "readme": {
+        "url": "registry-documents/152570fab337c9bbec6e154c1f87117984499c89822481b51c81c4126e82d82c.md",
+        "sha256": "sha256:152570fab337c9bbec6e154c1f87117984499c89822481b51c81c4126e82d82c",
+        "byte_size": 539,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "release_notes": {
+        "url": "registry-documents/0c7c585b1067f4b43bcbfd6c6193f861df9b45a3610f8672b0d52c338327580f.md",
+        "sha256": "sha256:0c7c585b1067f4b43bcbfd6c6193f861df9b45a3610f8672b0d52c338327580f",
+        "byte_size": 430,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "artifacts": [
+        {
+          "cart_artifact": "artifact.875781393f29ca74807686d2a70647d82dbeef1de45284caa909c77460dda7ec",
+          "artifact_target": {},
+          "format": "cart.zip.v1",
+          "bundle_sha256": "sha256:875781393f29ca74807686d2a70647d82dbeef1de45284caa909c77460dda7ec",
+          "byte_size": 566723,
+          "download": {
+            "kind": "http",
+            "url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/tobu-tobu-girl-deluxe-1.0.1.875781393f29ca74807686d2a70647d82dbeef1de45284caa909c77460dda7ec.cart"
+          },
+          "resources": [
+            {
+              "resource_type": "content",
+              "resource_id": "org.continue.resource.game.tobu-tobu-girl-deluxe",
+              "name": "Tobu Tobu Girl Deluxe",
+              "version": "1.0.0",
+              "resource_path": "game/",
+              "trust_class": "other",
+              "requires": []
+            }
+          ],
+          "author": "Tangram Games; potato-tan",
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ]
+    },
+    {
+      "cart_release": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "updated_at": "2026-12-03T00:00:00Z",
+      "readme": {
+        "url": "registry-documents/152570fab337c9bbec6e154c1f87117984499c89822481b51c81c4126e82d82c.md",
+        "sha256": "sha256:152570fab337c9bbec6e154c1f87117984499c89822481b51c81c4126e82d82c",
+        "byte_size": 539,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "release_notes": {
+        "url": "registry-documents/c03bada8918aa2696f0193455441c8c13af59be70bd55574488afb21b132f947.md",
+        "sha256": "sha256:c03bada8918aa2696f0193455441c8c13af59be70bd55574488afb21b132f947",
+        "byte_size": 139,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "artifacts": [
+        {
+          "cart_artifact": "artifact.4cb966f0917198b5bf4c4ad007e3fddc5b81529854ca98572c9eda3f68088cf2",
+          "artifact_target": {},
+          "format": "cart.zip.v1",
+          "bundle_sha256": "sha256:4cb966f0917198b5bf4c4ad007e3fddc5b81529854ca98572c9eda3f68088cf2",
+          "byte_size": 140682,
+          "download": {
+            "kind": "http",
+            "url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/tobu-tobu-girl-deluxe-1.0.0.4cb966f0917198b5bf4c4ad007e3fddc5b81529854ca98572c9eda3f68088cf2.cart"
+          },
+          "resources": [
+            {
+              "resource_type": "content",
+              "resource_id": "org.continue.resource.game.tobu-tobu-girl-deluxe",
+              "name": "Tobu Tobu Girl Deluxe",
+              "version": "1.0.0",
+              "resource_path": "game/",
+              "trust_class": "other",
+              "requires": []
+            }
+          ],
+          "author": "Tangram Games; potato-tan",
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ]
+    }
+  ]
+}

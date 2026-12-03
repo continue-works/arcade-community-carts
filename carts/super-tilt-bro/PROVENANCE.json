@@ -9,5 +9,47 @@
   "source_tag": "1.1",
   "rom_modified": false,
   "screenshots": "Continue Dash / macOS arm64 / software libretro",
-  "credits": "CREDITS.md"
+  "credits": "CREDITS.md",
+  "artwork": {
+    "schema": "continue.community-artwork.v1",
+    "author": "Sylvain Gadrat and contributors",
+    "license": "WTFPL",
+    "source_repository": "https://github.com/sgadrat/super-tilt-bro",
+    "source_archive_sha256": "748666cd0c68b82719eebc9593865b9550c8905d0f31595becddcf967d327f46",
+    "sources": [
+      {
+        "path": "source/chr_rom.asm",
+        "sha256": "a59d2469f8f8cf99fe291403ff221fc3fad0ada84f62e565d07575d7062cdf02",
+        "source_url": "https://github.com/sgadrat/super-tilt-bro/blob/1.1/chr_rom.asm"
+      },
+      {
+        "path": "source/LICENSE",
+        "sha256": "0356258391e190dc1d44ea01565cfe627fe44e27dad693a0a54c2483a7b223e5",
+        "source_url": "https://github.com/sgadrat/super-tilt-bro/blob/1.1/LICENSE"
+      }
+    ],
+    "replaces_cover_sha256": "b1028ad300e6d71997de705b12358be43f244673dd13eceb14783e056ca66835",
+    "adaptation": "Continue 使用原作仓库素材制作 SVG 竖版、横版与图标：放大、裁切、分色及排版；不使用实体发行盒绘，不增加新版角色或联机承诺。",
+    "renderer": "ImageMagick SVG rasterization",
+    "outputs": {
+      "box-art": {
+        "path": "game/media/box-art.png",
+        "sha256": "874bbf0d080032724ad9721feb1998c3e0bb6676af08318c3fe7417de3e97e72",
+        "width": 600,
+        "height": 800
+      },
+      "cover": {
+        "path": "game/media/cover.png",
+        "sha256": "dc76da21e485194aeb0cd40ae1fa7213ac23afc8c7995fbce6e713902e32a803",
+        "width": 1200,
+        "height": 600
+      },
+      "icon": {
+        "path": "game/media/icon.png",
+        "sha256": "e79de469ba01f2213f784ac7f1057887d2e05a1c7722f53f0a7131e80ef4f10f",
+        "width": 512,
+        "height": 512
+      }
+    }
+  }
 }

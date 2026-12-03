@@ -15,10 +15,11 @@
       "media": [
         {
           "path": "media/box-art.png",
-          "sha256": "b1028ad300e6d71997de705b12358be43f244673dd13eceb14783e056ca66835",
+          "sha256": "874bbf0d080032724ad9721feb1998c3e0bb6676af08318c3fe7417de3e97e72",
           "purpose": "cover",
-          "source_url": "https://sgadrat.itch.io/super-tilt-bro",
-          "caption": "Super Tilt Bro."
+          "source_url": "https://github.com/sgadrat/super-tilt-bro",
+          "caption": "Super Tilt Bro.",
+          "replaces_sha256": "b1028ad300e6d71997de705b12358be43f244673dd13eceb14783e056ca66835"
         },
         {
           "path": "media/screenshot-1.png",

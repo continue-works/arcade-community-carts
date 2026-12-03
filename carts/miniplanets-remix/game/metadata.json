@@ -16,10 +16,11 @@
       "media": [
         {
           "path": "media/box-art.png",
-          "sha256": "9908c4d1db063d8b179b707f31351d7fc71e3101cc9689f7bd9706dd231a39d6",
+          "sha256": "0453e23d891a3cbf29837110b1fc110d48416fe81499d8a87d7cdf587bbe75b6",
           "purpose": "cover",
-          "source_url": "https://sik.itch.io/miniplanets",
-          "caption": "Miniplanets REMIX"
+          "source_url": "https://github.com/sikthehedgehog/miniplanets",
+          "caption": "Miniplanets REMIX",
+          "replaces_sha256": "9908c4d1db063d8b179b707f31351d7fc71e3101cc9689f7bd9706dd231a39d6"
         },
         {
           "path": "media/screenshot-1.png",

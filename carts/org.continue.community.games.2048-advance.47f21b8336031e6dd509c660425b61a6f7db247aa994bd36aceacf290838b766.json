@@ -1,0 +1,177 @@
+{
+  "cart_id": "org.continue.community.games.2048-advance",
+  "name": {
+    "zh-CN": "2048 Advance",
+    "en": "2048 Advance"
+  },
+  "summary": {
+    "zh-CN": "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。",
+    "en": "Merge matching tiles with the directional pad, reach 2048, and save your board for later."
+  },
+  "default_locale": "zh-CN",
+  "tags": [
+    "homebrew",
+    "game",
+    "gba",
+    "single-player"
+  ],
+  "publisher": "Continue",
+  "resource_types": [
+    "content"
+  ],
+  "updated_at": "2026-12-03T00:00:00Z",
+  "media": {
+    "icon": [
+      {
+        "url": "media/69f260c8fcbea292a76a8e44555a5db9e6c14fc927f6abbf8f35f01ad4ddeb7e.webp",
+        "sha256": "sha256:69f260c8fcbea292a76a8e44555a5db9e6c14fc927f6abbf8f35f01ad4ddeb7e",
+        "byte_size": 10062,
+        "width": 512,
+        "height": 512
+      }
+    ],
+    "cover": [
+      {
+        "url": "media/e022553ab7e5ca5bcd8d10da2f15667d7a84a8489dbe9f0150ef63391251e4dc.webp",
+        "sha256": "sha256:e022553ab7e5ca5bcd8d10da2f15667d7a84a8489dbe9f0150ef63391251e4dc",
+        "byte_size": 31180,
+        "width": 1200,
+        "height": 600
+      }
+    ],
+    "screenshots": [
+      [
+        {
+          "url": "media/e763cd2708f1617b3139f435347bd7e52c0ed6d4a8a3e9b383a8720dc6b9d851.webp",
+          "sha256": "sha256:e763cd2708f1617b3139f435347bd7e52c0ed6d4a8a3e9b383a8720dc6b9d851",
+          "byte_size": 822,
+          "width": 240,
+          "height": 160
+        }
+      ],
+      [
+        {
+          "url": "media/7f6300e0c4ae7ce6b6c273cc0486c79fe2006763300f0430ffe16ec509d2635b.webp",
+          "sha256": "sha256:7f6300e0c4ae7ce6b6c273cc0486c79fe2006763300f0430ffe16ec509d2635b",
+          "byte_size": 928,
+          "width": 240,
+          "height": 160
+        }
+      ],
+      [
+        {
+          "url": "media/3878797dbc88a02fccbeb36804b8d60e567962eb643df628198f29d2a2f50708.webp",
+          "sha256": "sha256:3878797dbc88a02fccbeb36804b8d60e567962eb643df628198f29d2a2f50708",
+          "byte_size": 1122,
+          "width": 240,
+          "height": 160
+        }
+      ]
+    ]
+  },
+  "schema": "continue.cart-detail.v2",
+  "description": "用方向键合并相同数字，向 2048 前进，随时保存这一局的进度。",
+  "repository": {
+    "url": "https://github.com/continue-works/arcade-community-carts"
+  },
+  "readme": {
+    "url": "registry-documents/8d888a0169aef17e3e2a3dfd04cd4924213eaa6c4032ac579a16cd65628943ef.md",
+    "sha256": "sha256:8d888a0169aef17e3e2a3dfd04cd4924213eaa6c4032ac579a16cd65628943ef",
+    "byte_size": 533,
+    "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+  },
+  "releases": [
+    {
+      "cart_release": "1.0.1",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "updated_at": "2026-12-03T00:00:00Z",
+      "readme": {
+        "url": "registry-documents/8d888a0169aef17e3e2a3dfd04cd4924213eaa6c4032ac579a16cd65628943ef.md",
+        "sha256": "sha256:8d888a0169aef17e3e2a3dfd04cd4924213eaa6c4032ac579a16cd65628943ef",
+        "byte_size": 533,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "release_notes": {
+        "url": "registry-documents/0c7c585b1067f4b43bcbfd6c6193f861df9b45a3610f8672b0d52c338327580f.md",
+        "sha256": "sha256:0c7c585b1067f4b43bcbfd6c6193f861df9b45a3610f8672b0d52c338327580f",
+        "byte_size": 430,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "artifacts": [
+        {
+          "cart_artifact": "artifact.94fe84f64e1090a7e7aa26bdca7feeb62aee824d9bf65da841a1a95dd6cb5989",
+          "artifact_target": {},
+          "format": "cart.zip.v1",
+          "bundle_sha256": "sha256:94fe84f64e1090a7e7aa26bdca7feeb62aee824d9bf65da841a1a95dd6cb5989",
+          "byte_size": 436798,
+          "download": {
+            "kind": "http",
+            "url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/2048-advance-1.0.1.94fe84f64e1090a7e7aa26bdca7feeb62aee824d9bf65da841a1a95dd6cb5989.cart"
+          },
+          "resources": [
+            {
+              "resource_type": "content",
+              "resource_id": "org.continue.resource.game.2048-advance",
+              "name": "2048 Advance",
+              "version": "1.3.1",
+              "resource_path": "game/",
+              "trust_class": "other",
+              "requires": []
+            }
+          ],
+          "author": "Basil Termini; Carsten Teibes",
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ]
+    },
+    {
+      "cart_release": "1.0.0",
+      "prerelease": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "updated_at": "2026-12-03T00:00:00Z",
+      "readme": {
+        "url": "registry-documents/8d888a0169aef17e3e2a3dfd04cd4924213eaa6c4032ac579a16cd65628943ef.md",
+        "sha256": "sha256:8d888a0169aef17e3e2a3dfd04cd4924213eaa6c4032ac579a16cd65628943ef",
+        "byte_size": 533,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "release_notes": {
+        "url": "registry-documents/694cca212bc5fe494a0fda5cda6718d7c2dda9f7679385bc625d9b1c3a67b6ea.md",
+        "sha256": "sha256:694cca212bc5fe494a0fda5cda6718d7c2dda9f7679385bc625d9b1c3a67b6ea",
+        "byte_size": 130,
+        "base_url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/"
+      },
+      "artifacts": [
+        {
+          "cart_artifact": "artifact.4058c1b35251070569d6d994fb6aa62f32e385789e2902f8b64b55a9acf5e436",
+          "artifact_target": {},
+          "format": "cart.zip.v1",
+          "bundle_sha256": "sha256:4058c1b35251070569d6d994fb6aa62f32e385789e2902f8b64b55a9acf5e436",
+          "byte_size": 153898,
+          "download": {
+            "kind": "http",
+            "url": "https://raw.githubusercontent.com/continue-works/arcade-community-carts/main/artifacts/2048-advance-1.0.0.4058c1b35251070569d6d994fb6aa62f32e385789e2902f8b64b55a9acf5e436.cart"
+          },
+          "resources": [
+            {
+              "resource_type": "content",
+              "resource_id": "org.continue.resource.game.2048-advance",
+              "name": "2048 Advance",
+              "version": "1.3.1",
+              "resource_path": "game/",
+              "trust_class": "other",
+              "requires": []
+            }
+          ],
+          "author": "Basil Termini; Carsten Teibes",
+          "signature": {
+            "status": "not_provided"
+          }
+        }
+      ]
+    }
+  ]
+}
